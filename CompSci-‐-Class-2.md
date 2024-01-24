@@ -24,7 +24,7 @@ def resistors(R):
   R_eq=1/R_sum
   return R_eq
 #This function returns R_eq, description etc
-```
+
 """
 PARAMS: 
 rlist : ist of resistors, with resistance in ohms
@@ -32,5 +32,5 @@ rlist : ist of resistors, with resistance in ohms
 RETURN:
 Req: returns the equvalent resitance
 """
-
+```
 
