@@ -34,3 +34,7 @@ Req: returns the equvalent resitance
 """
 ```
 
+### ## Important Figures
+![Screenshot 2024-01-25 112034](https://github.com/wa07trai/Phys250/assets/134997977/d29e59cf-b76f-467b-8c38-d7e41e8c1a7f)
+
+![Screenshot 2024-01-25 112048](https://github.com/wa07trai/Phys250/assets/134997977/9544c694-6d0a-4417-86fb-ac1e5a35e257)
