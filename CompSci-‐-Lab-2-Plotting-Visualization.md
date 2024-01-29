@@ -24,16 +24,16 @@ useful for increasing the "zoom" on a plot
 
 `plt.figure()
 plt.subplot(2,2,1)
-plt.plot(x,y)
+plt.plot(x,y)`
 
-plt.subplot(2,2,2)
-plt.plot(x,y2)
+`plt.subplot(2,2,2)
+plt.plot(x,y2)`
 
-plt.subplot(2,2,3)
+`plt.subplot(2,2,3)
 plt.plot(x,y3)
-plt.ylim(-10,10)
+plt.ylim(-10,10)`
 
-plt.subplot(2,2,4)
+`plt.subplot(2,2,4)
 plt.plot(x,y)
 plt.plot(x,y2)
 plt.plot(x,y3)
