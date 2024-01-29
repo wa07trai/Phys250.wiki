@@ -21,8 +21,8 @@ This positions a label that is aligned in the bottom left corner of the plot
 
 `plt.ylim(-10,10)`
 useful for increasing the "zoom" on a plot
-`
-plt.figure()
+
+`plt.figure()
 plt.subplot(2,2,1)
 plt.plot(x,y)
 
@@ -37,8 +37,8 @@ plt.subplot(2,2,4)
 plt.plot(x,y)
 plt.plot(x,y2)
 plt.plot(x,y3)
-plt.ylim(-10,10)
-`
+plt.ylim(-10,10)`
+
 This is how you do a subplot
 
 ## Pictures
