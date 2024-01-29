@@ -16,7 +16,7 @@ This positions a label that is aligned in the bottom left corner of the plot
 
 ```myimage = image.imread("Siena_Obs_3.jpg")
 
-plt.imshow(myimage)```
+plt.imshow(myimage)``
 
 
 ```plt.ylim(-10,10)```
