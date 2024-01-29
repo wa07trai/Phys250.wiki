@@ -14,12 +14,12 @@ loads in the text, should be assigned to a variable
 
 This positions a label that is aligned in the bottom left corner of the plot
 
-`myimage = image.imread("Siena_Obs_3.jpg")
+`myimage = image.imread("Siena_Obs_3.jpg")`
 
-plt.imshow(myimage)`
+`plt.imshow(myimage)`
 
 
-```plt.ylim(-10,10)```
+`plt.ylim(-10,10)`
 useful for increasing the "zoom" on a plot
 
 ## Pictures
