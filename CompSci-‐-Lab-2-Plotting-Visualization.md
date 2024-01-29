@@ -37,7 +37,7 @@ plt.ylim(-10,10)`
 plt.plot(x,y)
 plt.plot(x,y2)
 plt.plot(x,y3)
-plt.ylim(-10,10)```
+plt.ylim(-10,10)`
 
 This is how you do a subplot
 
