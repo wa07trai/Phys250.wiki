@@ -2,6 +2,7 @@
 In this lab we used various plotting methods including histograms, 3D plots, scatterplots, and circular plots for functions of sin and cos. Additionally, we practiced importing data and reading in data using columns and rows
 
 ## Functions Used
+
 ```!wget```
 Reads in txt file for data
 ```np.loadtxt()```
