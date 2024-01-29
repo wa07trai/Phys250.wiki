@@ -5,18 +5,18 @@ In this lab we used various plotting methods including histograms, 3D plots, sca
 
 ```!wget```
 Reads in txt file for data
-```np.loadtxt()```
+`np.loadtxt()`
 loads in the text, should be assigned to a variable
 
-```plt.text(6000,15,s='White Dwarfs',
+`plt.text(6000,15,s='White Dwarfs',
     horizontalalignment='left',
-    verticalalignment='bottom')```
+    verticalalignment='bottom')`
 
 This positions a label that is aligned in the bottom left corner of the plot
 
-```myimage = image.imread("Siena_Obs_3.jpg")
+`myimage = image.imread("Siena_Obs_3.jpg")
 
-plt.imshow(myimage)``
+plt.imshow(myimage)`
 
 
 ```plt.ylim(-10,10)```
