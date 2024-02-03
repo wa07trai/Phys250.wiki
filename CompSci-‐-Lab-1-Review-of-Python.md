@@ -109,6 +109,7 @@ else:
 # 17*49
 #
 # Print which product is larger to the screen.```
+
 ```ruby# Are these two strings equal? If not write some code to figure out what is different.
 x = "00000000000000000000000000000000000000000000000000"
 
@@ -120,6 +121,7 @@ if x == y:
   print("yes they are the same")
 else:
   print("they are not the same")```
+
 ```ruby# Your code here
 
 feet=100
@@ -140,6 +142,7 @@ print(m)
 
 m = feet2miles(1000)
 print(m)```
+
 ```rubyfrom matplotlib import pyplot as plt
 
 t = np.linspace(0,10,10)
@@ -171,6 +174,7 @@ plt.xlabel("time")
 plt.ylabel("position")
 plt.title("a vs t",fontsize=10)
 plt.legend()```
+
 ```rubyfrom math import pi
 
 plt.figure(figsize=(10,4))
@@ -194,5 +198,14 @@ plt.ylabel("cos")
 plt.title("cos vs t",fontsize=10)
 plt.legend()```
 
+# Formatting
+$a_y=-9.8 m/s$
+---
+$v=15 m/s -9.8m/s^2*t$
+---
+$Δy=15m/st-9.8/2m/s*t^2$
 
 # Figures & Plots
+![download](https://github.com/wa07trai/Phys250/assets/134997977/504326a1-2f5d-4ec2-b199-fd56eea420b3)
+
+![download](https://github.com/wa07trai/Phys250/assets/134997977/4dc37519-81a4-4d9b-9084-f7e9f5763a4f)
