@@ -1,16 +1,23 @@
-# Overview
+## Overview
 The purpose of this lab was to review basic python scripting techniques such as functions, conditionals, loops, lists, print statements, markdown, proper coding syntax, and plotting. 
 
 ## Goals
 
-`print(f"my ratio = {myratio:.2f}")`
+`ruby 
+print(f"my ratio = {myratio:.2f}")
+`
 
-```fib = [1,2,3,5,8,13,21,34,55,84]`
-print(fib[7])```
+```ruby
+fib = [1,2,3,5,8,13,21,34,55,84]
+print(fib[7])
+```
 
-`print(mylist[1][2])`
+`ruby
+print(mylist[1][2])
+`
 
-```mylist=[]
+```ruby
+mylist=[]
 
 mylist.append(['One','Two','Three'])
 
@@ -20,9 +27,11 @@ mylist.append([1,2,3])
 
 combined_list=[]
 
-print(mylist)```
+print(mylist)
+```
 
-```# Use a while loop to print out the even numbers from 0-10 (inclusive)
+```ruby
+# Use a while loop to print out the even numbers from 0-10 (inclusive)
 
 import numpy as np
 myvals = np.arange(11)
@@ -70,7 +79,8 @@ for i in list:
 print(multiples)
 
 
-print(mysum)```
+print(mysum)
+```
 
 ```ruby
 # Put all the entries in the following list into a single string and print that string, using a for loop.
@@ -210,7 +220,7 @@ plt.title("cos vs t",fontsize=10)
 plt.legend()
 ```
 
-# Formatting
+## Formatting
 
 $a_y=-9.8 m/s$
 ---
