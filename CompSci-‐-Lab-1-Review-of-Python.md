@@ -2,20 +2,20 @@
 The purpose of this lab was to review basic python scripting techniques such as functions, conditionals, loops, lists, print statements, markdown, proper coding syntax, and plotting. 
 
 ## Goals
-
+This is a formatted print statement that cuts off a decimal print to two decimal places
 ```ruby 
 print(f"my ratio = {myratio:.2f}")
 ```
-
+This is a list that is printing out the 8th entry in the list fib
 ```ruby
 fib = [1,2,3,5,8,13,21,34,55,84]
 print(fib[7])
 ```
-
+This is a print statement for two lists within a single list. It takes the second list then prints the 3rd entry
 ```ruby
 print(mylist[1][2])
 ```
-
+This code showcases the append function and it's ability to add elements to lists, including lists themselves
 ```ruby
 mylist=[]
 
@@ -29,7 +29,7 @@ combined_list=[]
 
 print(mylist)
 ```
-
+This is a while loop with a counter of 100 that adds up multiples of 3 and appends them to a list
 ```ruby
 # Use a while loop to print out the even numbers from 0-10 (inclusive)
 
@@ -53,10 +53,8 @@ while counter <= 10:
 
     # Increment the counter
     counter += 1
-
-
-
 ```
+This is a for loop doing a similar process
 ```ruby
 # Use a for loop to add up the multiples of 3 that are less than 100.
 list=[]
@@ -72,16 +70,11 @@ for i in list:
      multiples.append(j)
      mysum=mysum+j
 
-
-
-
-
 print(multiples)
-
 
 print(mysum)
 ```
-
+This code combines string elements in a list into one single element
 ```ruby
 # Put all the entries in the following list into a single string and print that string, using a for loop.
 words = ['Once upon a ','midnight dreary ','while I pondered ','weak and weary']
@@ -98,6 +91,7 @@ for i in words:
 print(all_string)
 
 ```
+These are conditionals using mathematical inequality symbols to allow the program to decide which integer is larger.
 ```ruby
 # Test to see what is larger (without printing the answers to the
 # multiplication to the screen)
@@ -123,7 +117,7 @@ else:
 #
 # Print which product is larger to the screen.
 ```
-
+This is also applicable to strings.
 ```ruby
 # Are these two strings equal? If not write some code to figure out what is different.
 x = "00000000000000000000000000000000000000000000000000"
@@ -137,7 +131,7 @@ if x == y:
 else:
   print("they are not the same")
 ```
-
+This is a function that works to convert the input feet to the output miles.
 ```ruby
 # Your code here
 
@@ -160,7 +154,7 @@ print(m)
 m = feet2miles(1000)
 print(m)
 ```
-
+Basic plotting with MatPlotLib
 ```ruby 
 from matplotlib import pyplot as plt
 
@@ -194,7 +188,7 @@ plt.ylabel("position")
 plt.title("a vs t",fontsize=10)
 plt.legend()
 ```
-
+Importing math and plotting sine and cosine waves
 ```ruby 
 from math import pi
 
@@ -220,7 +214,7 @@ plt.title("cos vs t",fontsize=10)
 plt.legend()
 ```
 
-## Formatting
+This is some text formatting for a textbox in colab.
 
 $a_y=-9.8 m/s$
 ---
