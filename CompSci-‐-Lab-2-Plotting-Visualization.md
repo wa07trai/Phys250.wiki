@@ -2,6 +2,7 @@
 In this lab we used various plotting methods including histograms, 3D plots, scatterplots, and circular plots for functions of sin and cos. Additionally, we practiced importing data and reading in data using columns and rows.
 
 ## Goals
+### test
 ```ruby
 !wget http://www-personal.umich.edu/~mejn/cp/data/stars.txt
 # check out the contents of your current directory using
