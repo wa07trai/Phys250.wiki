@@ -240,4 +240,10 @@ plt.show()
 ![download (2)](https://github.com/wa07trai/Phys250/assets/134997977/16a90d5d-82fc-4a54-a862-6ea8cafe0c79)
 ![download (1)](https://github.com/wa07trai/Phys250/assets/134997977/2ad70439-d6a7-4935-88e3-7f06f86c7563)
 ![download](https://github.com/wa07trai/Phys250/assets/134997977/9c46fb52-2027-4f5b-ba23-2274817fb3a3)
+![download](https://github.com/wa07trai/Phys250/assets/134997977/10ffec3c-d120-4a8c-b4c6-78d49652daea)
+![download](https://github.com/wa07trai/Phys250/assets/134997977/f45b6df2-2f60-4da8-a5c4-bb2df63fc5e1)
+![download](https://github.com/wa07trai/Phys250/assets/134997977/d15d0dda-9347-4e62-b480-abf12b7ab2f6)
+![download](https://github.com/wa07trai/Phys250/assets/134997977/d3848c45-ef17-4ded-b432-8d76680803a7)
+![download](https://github.com/wa07trai/Phys250/assets/134997977/be663e9f-5379-44eb-8156-8cac84c80a3a)
+
 
