@@ -175,6 +175,37 @@ plt.plot(x,y3)
 plt.ylim(-10,10)
 ```
 ```ruby
+# enter your code here
+#read in code from website
+!wget http://www-personal.umich.edu/~mejn/cp/data/millikan.txt
+#load the data
+millikan = np.loadtxt('millikan.txt')
+#set frequency to the first column
+frequency = millikan[:,0]
+#set voltage to the second column
+voltage = millikan[:,1]
+#plot the data
+c = np.polyfit(frequency,voltage,1)
+plt.figure(figsize=(7,6))
+plt.plot(frequency,voltage,"bo",label="label")
+#create best-fit line
+xline = np.linspace(np.min(frequency),np.max(frequency),100)
+yline = np.polyval(c,xline)
+plt.plot(xline, yline)
+
+#work on the equation
+slope, intercept = c
+
+work = intercept
+e = 1.6*10**-19
+h = slope * e
+
+print("work function:")
+print(work)
+print("Planck's constant:")
+print(h)
+```
+```ruby
 fig = plt.figure()
 # this plot could descibe a charge moving in a magnetic field that is plotted with anouther dimension z or against the dimension time
 # keeping the projection = 3d
