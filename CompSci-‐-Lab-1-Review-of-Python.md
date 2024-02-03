@@ -125,7 +125,8 @@ y = "00000000000000000000000000000000000000000000O00000"
 if x == y:
   print("yes they are the same")
 else:
-  print("they are not the same")```
+  print("they are not the same")
+```
 
 ```ruby
 # Your code here
@@ -147,7 +148,8 @@ m = feet2miles(1)
 print(m)
 
 m = feet2miles(1000)
-print(m)```
+print(m)
+```
 
 ```ruby 
 from matplotlib import pyplot as plt
@@ -180,7 +182,8 @@ plt.plot(t,y,'cs',markersize=15,label="points")
 plt.xlabel("time")
 plt.ylabel("position")
 plt.title("a vs t",fontsize=10)
-plt.legend()```
+plt.legend()
+```
 
 ```ruby 
 from math import pi
@@ -204,7 +207,8 @@ plt.plot(t,y,'cs',markersize=15,label="l")
 plt.xlabel("time")
 plt.ylabel("cos")
 plt.title("cos vs t",fontsize=10)
-plt.legend()```
+plt.legend()
+```
 
 # Formatting
 
