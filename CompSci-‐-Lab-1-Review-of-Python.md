@@ -1,7 +1,7 @@
 # Overview
 The purpose of this lab was to review basic python scripting techniques such as functions, conditionals, loops, lists, print statements, markdown, proper coding syntax, and plotting. 
 
-## # Goals
+## Goals
 
 `print(f"my ratio = {myratio:.2f}")`
 
