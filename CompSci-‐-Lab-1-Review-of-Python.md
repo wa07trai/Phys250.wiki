@@ -71,7 +71,9 @@ print(multiples)
 
 
 print(mysum)```
-```ruby# Put all the entries in the following list into a single string and print that string, using a for loop.
+
+```ruby
+# Put all the entries in the following list into a single string and print that string, using a for loop.
 words = ['Once upon a ','midnight dreary ','while I pondered ','weak and weary']
 
 
@@ -86,7 +88,8 @@ for i in words:
 print(all_string)
 
 ```
-```ruby# Test to see what is larger (without printing the answers to the
+```ruby
+# Test to see what is larger (without printing the answers to the
 # multiplication to the screen)
 #
 
@@ -110,7 +113,8 @@ else:
 #
 # Print which product is larger to the screen.```
 
-```ruby# Are these two strings equal? If not write some code to figure out what is different.
+```ruby
+# Are these two strings equal? If not write some code to figure out what is different.
 x = "00000000000000000000000000000000000000000000000000"
 
 y = "00000000000000000000000000000000000000000000O00000"
@@ -122,7 +126,8 @@ if x == y:
 else:
   print("they are not the same")```
 
-```ruby# Your code here
+```ruby
+# Your code here
 
 feet=100
 
@@ -143,7 +148,8 @@ print(m)
 m = feet2miles(1000)
 print(m)```
 
-```rubyfrom matplotlib import pyplot as plt
+```ruby 
+from matplotlib import pyplot as plt
 
 t = np.linspace(0,10,10)
 plt.figure(figsize=(18,7))
@@ -175,7 +181,8 @@ plt.ylabel("position")
 plt.title("a vs t",fontsize=10)
 plt.legend()```
 
-```rubyfrom math import pi
+```ruby 
+from math import pi
 
 plt.figure(figsize=(10,4))
 
