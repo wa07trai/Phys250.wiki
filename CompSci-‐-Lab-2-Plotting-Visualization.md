@@ -1,47 +1,211 @@
 ## Overview
-In this lab we used various plotting methods including histograms, 3D plots, scatterplots, and circular plots for functions of sin and cos. Additionally, we practiced importing data and reading in data using columns and rows
+In this lab we used various plotting methods including histograms, 3D plots, scatterplots, and circular plots for functions of sin and cos. Additionally, we practiced importing data and reading in data using columns and rows.
 
-## Functions Used
+## Goals
+```ruby
+!wget http://www-personal.umich.edu/~mejn/cp/data/stars.txt
+# check out the contents of your current directory using
+!ls
+star_data = np.loadtxt('stars.txt')
+# set the first column equal to temp in Kelvin
+temp = star_data[:,0]
 
-```!wget```
-Reads in txt file for data
-`np.loadtxt()`
-loads in the text, should be assigned to a variable
+# set the second column equal to magnitude
+mag = star_data[:,1]
 
-`plt.text(6000,15,s='White Dwarfs',
+# open a figure
+plt.figure(figsize=(7,6))
+
+# use the plt.plot command to plot magnitude versus temperature
+plt.plot(temp,mag,'b*',alpha=.2)
+# plot the points using blue stars
+# set alpha=.2 so you can see the points better
+
+
+# limit the x range uto (0,13000) using plt.xlim()
+plt.xlim(0,13000)
+
+# limit the x range uto (-5,20) using plt.ylim()
+plt.ylim(-5,20)
+
+# invert the x axis so that high lumonisities are on the left
+ax = plt.gca()
+ax.invert_xaxis()
+
+# invert the y axis because magnitudes are weird in that
+# brighter objects have lower magnitudes
+ax.invert_yaxis()
+
+# label your x and y axis
+plt.ylabel("Magnitude of Stars")
+plt.xlabel("Magnitude of Temperature")
+
+# the sequence in the lower left is white dwarfs
+
+# add a text label to show where the white dwarfs are
+# using plt.text()  (use help(plt.text) to learn how to use it.)
+#help(plt.text)
+plt.text(6000,15,s='White Dwarfs',
     horizontalalignment='left',
-    verticalalignment='bottom')`
+    verticalalignment='bottom')
 
-This positions a label that is aligned in the bottom left corner of the plot
+# the sequence around T=5000 and magnitude=0 are giants
+# add a label to show where the giants are using plt.text()
+```
 
-`myimage = image.imread("Siena_Obs_3.jpg")`
+```ruby
+# plot again using the scatter plot command,
+plt.scatter(temp, mag, c=temp, cmap='gray')
+plt.ylabel("Magnitude of Stars")
+plt.xlabel("Temperature of Stars")
+ax = plt.gca()
+ax.invert_xaxis()
+ax.invert_yaxis()
+plt.show()
+# and color code by the temperature of the star
+# note that c=mycolor is how you add color to the scatter plot.
+```
+```ruby
+# create an array of radial values, r, that range from 0 to 2 with 200 steps
+r=np.linspace(0, 2, 200)
+# create an array of angles, theta, that is 2*np.pi*r
+print(r)
+theta=[]
 
-`plt.imshow(myimage)`
+for i in r:
+  y=2*np.pi*i
+  theta.append(y)
 
+print(theta)
 
-`plt.ylim(-10,10)`
-useful for increasing the "zoom" on a plot
+# the main plotting commands are in place below
+fig, ax = plt.subplots(subplot_kw={'projection': 'polar'})
+ax.plot(theta, r)
+ax.set_rmax(2)
+ax.set_rticks([0.5, 1, 1.5, 2])  # Less radial ticks
+ax.set_rlabel_position(-22.5)  # Move radial labels away from plotted line
+ax.grid(True)
 
-`plt.figure()
+ax.set_title("A line plot on a polar axis", va='bottom')
+plt.show()
+```
+```ruby
+# make another polar plot showing sine and cosine of theta
+# let theta range from zero to 2 pi, with 200 steps
+
+theta = np.linspace(0,2*np.pi,200)
+r = np.sin(theta)
+
+fig, ax = plt.subplots(subplot_kw={'projection': 'polar'},figsize=(6,6))
+
+ax.plot(theta, r)
+
+# enter code to plot cos(theta)
+r=np.cos(theta)
+
+fig, ax = plt.subplots(subplot_kw={'projection': 'polar'},figsize=(6,6))
+
+ax.plot(theta, r)
+
+ax.set_rticks([0.25, .5, .75,1])  # Less radial ticks
+ax.grid(True)
+```
+```ruby
+# here we are downloading an image from the web using the linux tool wget
+# the exclamation point tells us that this is a linux command
+!wget http://www.envisionarchitects.com/files/9615/5017/1251/Siena_Obs_3.jpg
+
+# we will use the image reader from matplotlib
+# (there are other options - feel free to google)
+# enter the image name below
+myimage = image.imread("Siena_Obs_3.jpg")
+
+plt.imshow(myimage)
+```
+
+Histogram of Data
+```ruby
+import statistics
+
+plt.figure(figsize=(8,6))
+
+gauss_values = np.random.normal(loc=0,size=2000)
+plt.hist(gauss_values)
+print("average value = {:.2f}".format(np.mean(gauss_values)))
+print("the STD = {:.2f}".format(np.std(gauss_values)))
+
+# add code to plot a vertical line at the average
+plt.axvline()
+y=np.average(gauss_values)
+x=np.std(gauss_values)
+z=y+x
+v=y-x
+# add code to plot dotted vertical lines at
+plt.axvline(z) # average + std
+plt.axvline(v)
+# average - std
+# once your figure is set, try increasing the sample size
+# what happens to the mean and std as the sample size increases?
+
+#mean and standard deviation values start to decrease as sample size increase
+```
+```ruby
+x=np.linspace(0,2*np.pi,1000)
+
+y=np.sin(x)
+y2=np.cos(x)
+y3=np.sin(x)/np.cos(x)
+
+# Your code here
+plt.figure()
 plt.subplot(2,2,1)
-plt.plot(x,y)`
+plt.plot(x,y)
 
-`plt.subplot(2,2,2)
-plt.plot(x,y2)`
+plt.subplot(2,2,2)
+plt.plot(x,y2)
 
-`plt.subplot(2,2,3)
+plt.subplot(2,2,3)
 plt.plot(x,y3)
-plt.ylim(-10,10)`
+plt.ylim(-10,10)
 
-`plt.subplot(2,2,4)
+plt.subplot(2,2,4)
 plt.plot(x,y)
 plt.plot(x,y2)
 plt.plot(x,y3)
-plt.ylim(-10,10)`
+plt.ylim(-10,10)
+```
+```ruby
+fig = plt.figure()
+# this plot could descibe a charge moving in a magnetic field that is plotted with anouther dimension z or against the dimension time
+# keeping the projection = 3d
+# ctreates the 3d plot
+ax = plt.axes(projection = '3d')
+time = np.linspace(0,10)
+x = np.cos(time)
+y = np.sin(time)
+plt.plot(x,y,time)
 
-This is how you do a subplot
+# add your title here!
+```
+```ruby
+t = np.linspace(-10, 10, 100)
+sig = 1 / (1 + np.exp(-t))
 
-## Pictures
+plt.axhline(y=0, color="black", linestyle="--")
+plt.axhline(y=0.5, color="black", linestyle=":")
+plt.axhline(y=1.0, color="black", linestyle="--")
+plt.axvline(color="grey")
+plt.axline((0, 0.5), slope=0.25, color="black", linestyle=(0, (5, 5)))
+plt.plot(t, sig, linewidth=2, label=r"$\sigma(t) = \frac{1}{1 + e^{-t}}$")
+plt.xlim(-10, 10)
+plt.xlabel("t")
+plt.legend(fontsize=14)
+plt.show()
+```
+
+
+
+## Figures & Plots
 ![download (2)](https://github.com/wa07trai/Phys250/assets/134997977/16a90d5d-82fc-4a54-a862-6ea8cafe0c79)
 ![download (1)](https://github.com/wa07trai/Phys250/assets/134997977/2ad70439-d6a7-4935-88e3-7f06f86c7563)
 ![download](https://github.com/wa07trai/Phys250/assets/134997977/9c46fb52-2027-4f5b-ba23-2274817fb3a3)
