@@ -2,7 +2,10 @@
 In this lab we used various plotting methods including histograms, 3D plots, scatterplots, and circular plots for functions of sin and cos. Additionally, we practiced importing data and reading in data using columns and rows.
 
 ## Goals
-### test
+
+***
+
+### Plotting the magnitude and temperatures of stars, there is a labeled portion stating the range of White Dwarf stars within the plot. The axes are inverted.
 ```ruby
 !wget http://www-personal.umich.edu/~mejn/cp/data/stars.txt
 # check out the contents of your current directory using
@@ -53,7 +56,7 @@ plt.text(6000,15,s='White Dwarfs',
 # the sequence around T=5000 and magnitude=0 are giants
 # add a label to show where the giants are using plt.text()
 ```
-
+### This is the same plot except using the scatter plot system in MatPlotLib
 ```ruby
 # plot again using the scatter plot command,
 plt.scatter(temp, mag, c=temp, cmap='gray')
@@ -66,6 +69,7 @@ plt.show()
 # and color code by the temperature of the star
 # note that c=mycolor is how you add color to the scatter plot.
 ```
+### Radial values plotted on a circular graph with various angles and tick marks 
 ```ruby
 # create an array of radial values, r, that range from 0 to 2 with 200 steps
 r=np.linspace(0, 2, 200)
@@ -90,6 +94,7 @@ ax.grid(True)
 ax.set_title("A line plot on a polar axis", va='bottom')
 plt.show()
 ```
+### More developed version of the polar plot, except showcasing the behavior of sine and cosine
 ```ruby
 # make another polar plot showing sine and cosine of theta
 # let theta range from zero to 2 pi, with 200 steps
@@ -111,6 +116,7 @@ ax.plot(theta, r)
 ax.set_rticks([0.25, .5, .75,1])  # Less radial ticks
 ax.grid(True)
 ```
+### This code is showing the user how to enter a picture into a plot and display it.
 ```ruby
 # here we are downloading an image from the web using the linux tool wget
 # the exclamation point tells us that this is a linux command
@@ -124,7 +130,7 @@ myimage = image.imread("Siena_Obs_3.jpg")
 plt.imshow(myimage)
 ```
 
-Histogram of Data
+### Simple histogram of Data with +-STD and the mean of the data set plotted using a vertical line.
 ```ruby
 import statistics
 
@@ -150,6 +156,7 @@ plt.axvline(v)
 
 #mean and standard deviation values start to decrease as sample size increase
 ```
+### Multipanel plot showing sine, cosine, tangent, and all three. Includes a way to zoom in (editing the plot axes)
 ```ruby
 x=np.linspace(0,2*np.pi,1000)
 
@@ -175,6 +182,7 @@ plt.plot(x,y2)
 plt.plot(x,y3)
 plt.ylim(-10,10)
 ```
+### This is a functional plot that tells us Planck's constant and also the work function 
 ```ruby
 # enter your code here
 #read in code from website
