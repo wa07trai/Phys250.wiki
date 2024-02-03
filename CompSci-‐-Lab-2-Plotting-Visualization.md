@@ -214,6 +214,7 @@ print(work)
 print("Planck's constant:")
 print(h)
 ```
+### A 3D plot showcasing an electric charge in a magnetic field perhaps moving in the z direction or across time.
 ```ruby
 fig = plt.figure()
 # this plot could descibe a charge moving in a magnetic field that is plotted with anouther dimension z or against the dimension time
@@ -227,6 +228,7 @@ plt.plot(x,y,time)
 
 # add your title here!
 ```
+### This is a random plot
 ```ruby
 t = np.linspace(-10, 10, 100)
 sig = 1 / (1 + np.exp(-t))
@@ -254,5 +256,5 @@ plt.show()
 ![download](https://github.com/wa07trai/Phys250/assets/134997977/d15d0dda-9347-4e62-b480-abf12b7ab2f6)
 ![download](https://github.com/wa07trai/Phys250/assets/134997977/d3848c45-ef17-4ded-b432-8d76680803a7)
 ![download](https://github.com/wa07trai/Phys250/assets/134997977/be663e9f-5379-44eb-8156-8cac84c80a3a)
-
+![download](https://github.com/wa07trai/Phys250/assets/134997977/1c5b8a8b-4165-4fdc-ab31-1b94ee475722)
 
