@@ -111,7 +111,8 @@ else:
 # or
 # 17*49
 #
-# Print which product is larger to the screen.```
+# Print which product is larger to the screen.
+```
 
 ```ruby
 # Are these two strings equal? If not write some code to figure out what is different.
