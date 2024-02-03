@@ -205,7 +205,7 @@ $v=15 m/s -9.8m/s^2*t$
 ---
 $Δy=15m/st-9.8/2m/s*t^2$
 
-# Figures & Plots
+## Figures & Plots
 ![download](https://github.com/wa07trai/Phys250/assets/134997977/504326a1-2f5d-4ec2-b199-fd56eea420b3)
 
 ![download](https://github.com/wa07trai/Phys250/assets/134997977/4dc37519-81a4-4d9b-9084-f7e9f5763a4f)
