@@ -1,0 +1,110 @@
+# Overview
+In this lab we used the Euler approximation and compared it to the general solution for a differential equation modeling radioactive half-life. We practiced setting up two functions an initialize function and a compute function. The values that were returned from the initialize function were then used for the compute function. We used formatted print statements and the functions np.mean and np.std.
+
+# Functions & Goals
+
+this function takes in a list of numbers and finds the mean and STD and then returns their value
+```ruby
+#this function takes in a list of numbers and finds the mean and STD and then returns their value
+
+def function(x):
+  i=np.mean(x)
+  j=np.std(x)
+  print(i,j)
+  return i,j
+```
+This calculates and returns the array for n_nuclei and t, it returns those values for the compute function 
+
+In order to increase the accuracy of our approximation we can make the tmax value larger or the dt value smaller. We also use the np.zeroes function as a quick way to initialize our list with zeros.
+
+```ruby
+import math
+tau=math.tau
+
+
+
+
+def initialize(N0,tau,tmax,dt):
+   # This will be the size of our timesteps
+  nsteps = int(tmax/dt)
+  t=np.zeros(nsteps)
+  n_nuclei= np.zeros(nsteps)
+  n_nuclei[0]=N0
+  return t, n_nuclei
+```
+This function utilizes t to recalculate n_nuclei from N0 and returns the appropriate values for n_nuclei for the respective initial conditions.
+
+```ruby
+#This function takes in the inputs and loops over the length of the t array, making the calculations on n_nuclei and t
+def calculate(t,n_nuclei,dt,tau):
+  for i in range(1,len(t)):
+
+    n_nuclei[i] = n_nuclei[i-1] - n_nuclei[i-1]/tau * dt
+    t[i] = t[i-1] + dt
+
+  return t,n_nuclei
+```
+This is the plot for the analytic function vs the approximation.
+```ruby
+plt.figure()
+plt.plot(t,n_nuclei)
+plt.xlabel("time")
+plt.ylabel("number nuclei")
+
+# plot the analytic solution using a solid black line
+import math
+
+y_analytic= N0*np.exp(1)**(-t/tau)
+
+plt.plot(t,y_analytic)
+```
+This is the code for plotting a group of subplots with various values of dt, leading to 3 different plots of varying accuracies in the approximation of the half life function.
+
+```ruby
+# code to get number of nuclei and time for dt = 0.05 s
+plt.tight_layout()
+dt=.05
+t,n_nuclei=initialize(N0,tau,tmax,dt)
+t,n_nuclei=calculate(t,n_nuclei,dt,tau)
+y_analytic= N0*np.exp(1)**(-t/tau)
+plt.figure()
+plt.subplot(2,2,1)
+plt.plot(t,n_nuclei)
+plt.xlabel("time")
+plt.ylabel("number nuclei")
+plt.subplot(2,2,1)
+plt.plot(t,y_analytic)
+plt.legend()
+
+# code to get number of nuclei and time for dt = 0.2 s
+plt.tight_layout()
+dt=.02
+t,n_nuclei=initialize(N0,tau,tmax,dt)
+t,n_nuclei=calculate(t,n_nuclei,dt,tau)
+y_analytic= N0*np.exp(1)**(-t/tau)
+
+plt.subplot(2,2,2)
+plt.plot(t,n_nuclei)
+plt.xlabel("time")
+plt.ylabel("number nuclei")
+plt.subplot(2,2,2)
+plt.plot(t,y_analytic)
+plt.legend()
+
+# code to get number of nuclei and time for dt = 0.5 s
+plt.tight_layout()
+dt=.5
+t,n_nuclei=initialize(N0,tau,tmax,dt)
+t,n_nuclei=calculate(t,n_nuclei,dt,tau)
+y_analytic= N0*np.exp(1)**(-t/tau)
+
+plt.subplot(2,2,3)
+plt.plot(t,n_nuclei)
+plt.xlabel("time")
+plt.ylabel("number nuclei")
+plt.subplot(2,2,3)
+plt.plot(t,y_analytic)
+plt.legend()
+```
+
+# Figures
