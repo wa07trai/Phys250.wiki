@@ -1,6 +1,17 @@
 # Overview
 In this lab we used the Euler approximation and compared it to the general solution for a differential equation modeling radioactive half-life. We practiced setting up two functions an initialize function and a compute function. The values that were returned from the initialize function were then used for the compute function. We used formatted print statements and the functions np.mean and np.std.
 
+In addition we had to answer the following questions:
+Definition of of an ODE?
+
+What is a Taylor Expansion and why is it helpful?
+
+What is the general form of the Euler method and why is this useful for approximating a solution to a differential equation?
+
+How was the Euler method applied to approximate how the number of a Uranium atoms decline as a function of time?
+
+Compare the analytic solution with the Euler approximation to varying degrees of accuracy, how does timestep affect accuracy?
+
 # Functions & Goals
 
 this function takes in a list of numbers and finds the mean and STD and then returns their value
