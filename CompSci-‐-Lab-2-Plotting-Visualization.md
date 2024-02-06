@@ -257,23 +257,3 @@ plt.show()
 ![download](https://github.com/wa07trai/Phys250/assets/134997977/d3848c45-ef17-4ded-b432-8d76680803a7)
 ![download](https://github.com/wa07trai/Phys250/assets/134997977/be663e9f-5379-44eb-8156-8cac84c80a3a)
 ![download](https://github.com/wa07trai/Phys250/assets/134997977/1c5b8a8b-4165-4fdc-ab31-1b94ee475722)
-
-<html>
-<body>
-<!--StartFragment-->
-Background: describe ODEDefine what an ordinary differential equation is | 1 ptsFull Marks0 ptsNo Marks | 1 ptsFull Marks | 0 ptsNo Marks | 1 pts
--- | -- | -- | -- | --
-1 ptsFull Marks | 0 ptsNo Marks
-This criterion is linked to a Learning OutcomeBackground: Taylor ExpansionDescribe what a Taylor Expansion is and why it is useful | 1 ptsFull Marks0 ptsNo Marks | 1 ptsFull Marks | 0 ptsNo Marks | 1 pts
-1 ptsFull Marks | 0 ptsNo Marks
-This criterion is linked to a Learning OutcomeBackground: Euler MethodDescribe the general form of the Euler Method and why this is useful for approximating a solution to a differential equation. | 1 ptsFull Marks0 ptsNo Marks | 1 ptsFull Marks | 0 ptsNo Marks | 1 pts
-1 ptsFull Marks | 0 ptsNo Marks
-This criterion is linked to a Learning OutcomeThis Lab: Euler methodDescribe how we apply the Euler method to approximate how the number of Uranium atoms declines as a function of time. | 1 ptsFull Marks0 ptsNo Marks | 1 ptsFull Marks | 0 ptsNo Marks | 1 pts
-1 ptsFull Marks | 0 ptsNo Marks
-This criterion is linked to a Learning OutcomeThis Lab: Analytic SolutionNote that in this particular example, we can solve the equation analytically. Nonetheless, this provides a nice way to introduce the Euler method and examine how some of our numerical choices affect the accuracy of our result. | 1 ptsFull Marks0 ptsNo Marks | 1 ptsFull Marks | 0 ptsNo Marks | 1 pts
-1 ptsFull Marks | 0 ptsNo Marks
-This criterion is linked to a Learning OutcomeThis Lab: Effect of Time StepDescribe does the time step in the Euler method affect the accuracy of your results. Include the graph that illustrates how the time step affects the accuracy of your results.
-
-<!--EndFragment-->
-</body>
-</html>
