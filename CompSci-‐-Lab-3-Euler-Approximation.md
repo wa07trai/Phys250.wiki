@@ -124,6 +124,147 @@ plt.plot(t,y_analytic)
 plt.legend()
 ```
 
+```ruby
+def req_parallel(R1):
+   
+    zlist = []
+    for i in R1:
+      z=1/i
+      zlist.append(z)   
+    r = 0
+    for i in zlist:
+        r +=i  
+        j=1/r
+    return j
+
+    print(f"{j}")
+```
+
+```ruby
+def acceleration(P,m,v):
+  a=P/(m*v)
+  return a 
+```
+
+```ruby
+def initialize(v0,tmax,dt):
+  nsteps=int(tmax/dt)
+  v=np.zeros(nsteps)
+  t=np.zeros(nsteps)
+  v[0]=v0
+  return t, v
+```
+
+```ruby
+def calculate(t,v,dt,P,m):
+
+  for i in range(1,len(t)):
+
+    v[i] = v[i-1] + acceleration(P,m,v[i-1]) * dt
+    t[i] = t[i-1] + dt
+  return t, v
+```
+
+```ruby
+
+P =400
+m =70
+v0 =4
+dt =.1
+tmax =200
+
+# call initialize and save output as t,v
+t,v=initialize(v0,tmax,dt)
+# call calculate, and save output as tnoair,vnoair
+tnoair,vnoair=calculate(t,v,dt,P,m)
+
+# plot velocity vs time with a line
+plt.plot(t,v)
+plt.xlabel("Time")
+plt.ylabel("Velocity")
+plt.title('Velocity vs Time')
+plt.legend()
+# be sure to label the x and y axes
+# include a legend and figure title
+```
+
+```ruby
+def accel_resist(P,m,v,B2):
+  a=P/(m*v)-(B2/m)*v**2
+
+  return a
+```
+
+```ruby
+def calculate_resist(t,v,dt,P,m,B2):
+  for i in range(1,len(t)):
+    v[i] = v[i-1] + accel_resist(P,m,v[i-1],B2) * dt
+    t[i] = t[i-1] + dt  
+  return t,v 
+```
+
+```ruby
+############################################################
+# This is your main program that will call the functions.
+############################################################
+# set up variables
+
+P =400
+m =70
+v0 =4
+dt =.1
+tmax =200
+rho =1.225
+C =.5
+A =.33
+
+# calculate B2
+B2 =1/2*C*rho*A
+
+# call intialize, save output as t,v
+t,v=initialize(v0,tmax,dt)
+
+# calculate the Euler method with no air resistance
+tnoair,vnoair=calculate(t,v,dt,P,m)
+# save output as tnoair, vnoair
+
+# call intialize, save output as t,v
+t,v=initialize(v0,tmax,dt)
+# calculate the Euler method WITH air resistance
+tair,vair=calculate_resist(t,v,dt,P,m,B2)
+
+# save output as tair, vair
+
+
+###############################################################
+# PLOT YOUR RESULTS
+###############################################################
+
+# open a figure, and make your figure size (6,6)
+plt.plot(figuresize=(6,6))
+# plot velocity with no air resistance vs time with a solid line
+plt.plot(tnoair,vnoair,'-',label="No Air")
+
+plt.xlabel("Time(s)")
+plt.ylabel("Velocity w/ No Air(m/s)")
+plt.title("Time v Velocity No Air")
+
+# plot velocity with air resistance vs time with a dashed line
+plt.plot(tair,vair,"--",label="Air")
+
+plt.xlabel("Time(s)")
+plt.ylabel("Velocity w/ Air(m/s)")
+plt.title("Time vs Velocity")
+
+plt.legend()
+# be sure to label the x and y axes
+
+# include a legend and figure title
+
+
+```
+
 # Figures
 ![download](https://github.com/wa07trai/Phys250/assets/134997977/2073c750-07c3-46e5-b411-e11f66de5313)
 ![download](https://github.com/wa07trai/Phys250/assets/134997977/2cab9dcc-16e7-487d-b792-b68e0097e68d)
+![download](https://github.com/wa07trai/Phys250/assets/134997977/915936a4-d3e6-4faf-8f69-195b9e5603d7)
