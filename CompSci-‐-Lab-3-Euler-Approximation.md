@@ -3,15 +3,18 @@ In this lab we used the Euler approximation and compared it to the general solut
 
 In addition we had to answer the following questions:
 
-Definition of of an ODE?
+**Definition of of an ODE?** An ODE is a differential equation comprised of one or more derivatives of a function with respect to an independent variable.
 
-What is a Taylor Expansion and why is it helpful?
+**What is a Taylor Expansion and why is it helpful?** A Taylor expansion is the sum of n number of terms, where each term is the derivative of the function at a single point. The approximation follows the form:
 
-What is the general form of the Euler method and why is this useful for approximating a solution to a differential equation?
+$$f(x) = f(a) + f'(a)(x - a) + \frac{f''(a)}{2!}(x - a)^2 + \frac{f'''(a)}{3!}(x - a)^3 + \cdots + \frac{f^{(n)}(a)}{n!}(x - a)^n + \cdots$$
 
-How was the Euler method applied to approximate how the number of a Uranium atoms decline as a function of time?
 
-Compare the analytic solution with the Euler approximation to varying degrees of accuracy, how does timestep affect accuracy?
+**What is the general form of the Euler method and why is this useful for approximating a solution to a differential equation?** 
+
+**How was the Euler method applied to approximate how the number of a Uranium atoms decline as a function of time?**
+
+**Compare the analytic solution with the Euler approximation to varying degrees of accuracy, how does timestep affect accuracy?**
 
 # Functions & Goals
 
