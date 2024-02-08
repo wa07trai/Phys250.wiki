@@ -22,8 +22,6 @@ $$y_{n+1} = y_n + \Delta t \cdot f(t_n, y_n)$$
 
 this function takes in a list of numbers and finds the mean and STD and then returns their value
 ```ruby
-#this function takes in a list of numbers and finds the mean and STD and then returns their value
-
 def function(x):
   i=np.mean(x)
   j=np.std(x)
@@ -35,14 +33,7 @@ This calculates and returns the array for n_nuclei and t, it returns those value
 In order to increase the accuracy of our approximation we can make the tmax value larger or the dt value smaller. We also use the np.zeroes function as a quick way to initialize our list with zeros.
 
 ```ruby
-import math
-tau=math.tau
-
-
-
-
 def initialize(N0,tau,tmax,dt):
-   # This will be the size of our timesteps
   nsteps = int(tmax/dt)
   t=np.zeros(nsteps)
   n_nuclei= np.zeros(nsteps)
@@ -52,7 +43,6 @@ def initialize(N0,tau,tmax,dt):
 This function utilizes t to recalculate n_nuclei from N0 and returns the appropriate values for n_nuclei for the respective initial conditions.
 
 ```ruby
-#This function takes in the inputs and loops over the length of the t array, making the calculations on n_nuclei and t
 def calculate(t,n_nuclei,dt,tau):
   for i in range(1,len(t)):
 
@@ -67,9 +57,6 @@ plt.figure()
 plt.plot(t,n_nuclei)
 plt.xlabel("time")
 plt.ylabel("number nuclei")
-
-# plot the analytic solution using a solid black line
-import math
 
 y_analytic= N0*np.exp(1)**(-t/tau)
 
@@ -123,7 +110,7 @@ plt.subplot(2,2,3)
 plt.plot(t,y_analytic)
 plt.legend()
 ```
-
+This is a function that calculates the equivalent resistance for resistors in parallel.
 ```ruby
 def req_parallel(R1):
    
@@ -139,13 +126,13 @@ def req_parallel(R1):
 
     print(f"{j}")
 ```
-
+This function establishes a variable a, that is dependent upon several other currently blank variables
 ```ruby
 def acceleration(P,m,v):
   a=P/(m*v)
   return a 
 ```
-
+This function initializes the size of our array for time and velocity, which are both dependent upon nsteps.
 ```ruby
 def initialize(v0,tmax,dt):
   nsteps=int(tmax/dt)
@@ -154,7 +141,7 @@ def initialize(v0,tmax,dt):
   v[0]=v0
   return t, v
 ```
-
+This function actually goes through and calculates the step size for each velocity variable and time variable in our array of time and velocity.
 ```ruby
 def calculate(t,v,dt,P,m):
 
@@ -164,7 +151,7 @@ def calculate(t,v,dt,P,m):
     t[i] = t[i-1] + dt
   return t, v
 ```
-
+Initial values
 ```ruby
 
 P =400
@@ -187,14 +174,14 @@ plt.legend()
 # be sure to label the x and y axes
 # include a legend and figure title
 ```
-
+Calculated values for acceleration with air resistance 
 ```ruby
 def accel_resist(P,m,v,B2):
   a=P/(m*v)-(B2/m)*v**2
 
   return a
 ```
-
+calculated values for velocity with air resistance
 ```ruby
 def calculate_resist(t,v,dt,P,m,B2):
   for i in range(1,len(t)):
@@ -204,11 +191,6 @@ def calculate_resist(t,v,dt,P,m,B2):
 ```
 
 ```ruby
-############################################################
-# This is your main program that will call the functions.
-############################################################
-# set up variables
-
 P =400
 m =70
 v0 =4
@@ -235,11 +217,6 @@ tair,vair=calculate_resist(t,v,dt,P,m,B2)
 
 # save output as tair, vair
 
-
-###############################################################
-# PLOT YOUR RESULTS
-###############################################################
-
 # open a figure, and make your figure size (6,6)
 plt.plot(figuresize=(6,6))
 # plot velocity with no air resistance vs time with a solid line
@@ -260,8 +237,6 @@ plt.legend()
 # be sure to label the x and y axes
 
 # include a legend and figure title
-
-
 ```
 
 # Figures
