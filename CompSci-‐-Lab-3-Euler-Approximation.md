@@ -42,7 +42,7 @@ def initialize(N0,tau,tmax,dt):
   n_nuclei[0]=N0
   return t, n_nuclei
 ```
-This function utilizes t to recalculate n_nuclei from N0 and returns the appropriate values for n_nuclei for the respective initial conditions.
+This function utilizes t to recalculate n_nuclei from N0 and returns the appropriate values for n_nuclei for the respective initial conditions. Note that every time a new value for n_nuclei or time is calculated, it is based on the previous value for that variable
 
 ```ruby
 def calculate(t,n_nuclei,dt,tau):
@@ -53,18 +53,7 @@ def calculate(t,n_nuclei,dt,tau):
 
   return t,n_nuclei
 ```
-This is the plot for the analytic function vs the approximation.
-```ruby
-plt.figure()
-plt.plot(t,n_nuclei)
-plt.xlabel("time")
-plt.ylabel("number nuclei")
-
-y_analytic= N0*np.exp(1)**(-t/tau)
-
-plt.plot(t,y_analytic)
-```
-This is the code for plotting a group of subplots with various values of dt, leading to 3 different plots of varying accuracies in the approximation of the half life function.
+This is the code for plotting a group of subplots with various values of dt, leading to 3 different plots of varying accuracies in the approximation of the half life function. The reason why we are doing 3 plots of differing approximations is because we want to ensure that the outcome of our function is not dependent upon step size. It also helps us understand what the function is likely to look like for higher accuracies. i used tight layout command as a way to space out the subplots so that the labels were not overlapping each other.
 
 ```ruby
 # code to get number of nuclei and time for dt = 0.05 s
@@ -97,7 +86,6 @@ plt.subplot(2,2,2)
 plt.plot(t,y_analytic)
 plt.legend()
 
-# code to get number of nuclei and time for dt = 0.5 s
 plt.tight_layout()
 dt=.5
 t,n_nuclei=initialize(N0,tau,tmax,dt)
@@ -112,7 +100,7 @@ plt.subplot(2,2,3)
 plt.plot(t,y_analytic)
 plt.legend()
 ```
-This is a function that calculates the equivalent resistance for resistors in parallel.
+This is a function that calculates the equivalent resistance for resistors in parallel. It takes i in the list, inverts it and then adds all elements, inverting once more before returning a value.
 ```ruby
 def req_parallel(R1):
    
@@ -129,12 +117,13 @@ def req_parallel(R1):
     print(f"{j}")
 ```
 This function establishes a variable a, that is dependent upon several other currently blank variables
+
 ```ruby
 def acceleration(P,m,v):
   a=P/(m*v)
   return a 
 ```
-This function initializes the size of our array for time and velocity, which are both dependent upon nsteps.
+This function initializes the size of our array for time and velocity, which are both dependent upon nsteps. tmax does not affect accuracy, but it does increase the domain of the approximation, while dt does increase accuracy. 
 ```ruby
 def initialize(v0,tmax,dt):
   nsteps=int(tmax/dt)
@@ -153,7 +142,7 @@ def calculate(t,v,dt,P,m):
     t[i] = t[i-1] + dt
   return t, v
 ```
-Initial values
+Here are initial values for the air resistance problem, with plot included.
 ```ruby
 
 P =400
@@ -167,16 +156,13 @@ t,v=initialize(v0,tmax,dt)
 # call calculate, and save output as tnoair,vnoair
 tnoair,vnoair=calculate(t,v,dt,P,m)
 
-# plot velocity vs time with a line
 plt.plot(t,v)
 plt.xlabel("Time")
 plt.ylabel("Velocity")
 plt.title('Velocity vs Time')
 plt.legend()
-# be sure to label the x and y axes
-# include a legend and figure title
 ```
-Calculated values for acceleration with air resistance 
+Calculated values for acceleration with air resistance, which includes B1 for low velocity and B2 for high velocity air resistance.
 ```ruby
 def accel_resist(P,m,v,B2):
   a=P/(m*v)-(B2/m)*v**2
