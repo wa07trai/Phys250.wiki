@@ -191,55 +191,8 @@ def calculate_resist(t,v,dt,P,m,B2):
     t[i] = t[i-1] + dt  
   return t,v 
 ```
-This is just the plotting code with the variable outputs assigned in the correct order, which is a mistake I initially made of assigning them in the opposite, wrong order.
-```ruby
-P =400
-m =70
-v0 =4
-dt =.1
-tmax =200
-rho =1.225
-C =.5
-A =.33
+Notes: I noticed that when working on this lab, I had initially obtained by values of t and v in the wrong order, and likewise put the plotting order of (x,y) the opposite of what it should've been. 
 
-# calculate B2
-B2 =1/2*C*rho*A
-
-# call intialize, save output as t,v
-t,v=initialize(v0,tmax,dt)
-
-# calculate the Euler method with no air resistance
-tnoair,vnoair=calculate(t,v,dt,P,m)
-# save output as tnoair, vnoair
-
-# call intialize, save output as t,v
-t,v=initialize(v0,tmax,dt)
-# calculate the Euler method WITH air resistance
-tair,vair=calculate_resist(t,v,dt,P,m,B2)
-
-# save output as tair, vair
-
-# open a figure, and make your figure size (6,6)
-plt.plot(figuresize=(6,6))
-# plot velocity with no air resistance vs time with a solid line
-plt.plot(tnoair,vnoair,'-',label="No Air")
-
-plt.xlabel("Time(s)")
-plt.ylabel("Velocity w/ No Air(m/s)")
-plt.title("Time v Velocity No Air")
-
-# plot velocity with air resistance vs time with a dashed line
-plt.plot(tair,vair,"--",label="Air")
-
-plt.xlabel("Time(s)")
-plt.ylabel("Velocity w/ Air(m/s)")
-plt.title("Time vs Velocity")
-
-plt.legend()
-# be sure to label the x and y axes
-
-# include a legend and figure title
-```
 
 # Figures
 
