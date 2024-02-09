@@ -248,6 +248,6 @@ Some points on these figures:
 The N_Nuclei vs Time graph shows many plotted points for a variety of timesteps, this leads to increasingly accurate results and plots the points closer together. This is also an important step to take when you are approximating a function since you want to check to make sure that for different time steps it does not affect the shape of your function, since the time steps are independent of the variables in your function.
 
 
-<img src="https://github.com/wa07trai/Phys250/assets/134997977/2073c750-07c3-46e5-b411-e11f66de5313" width="100" height="100">
-<img src="https://github.com/wa07trai/Phys250/assets/134997977/2cab9dcc-16e7-487d-b792-b68e0097e68d" width="100" height="100">
-<img src="https://github.com/wa07trai/Phys250/assets/134997977/915936a4-d3e6-4faf-8f69-195b9e5603d7" width="100" height="100">
+<img src="https://github.com/wa07trai/Phys250/assets/134997977/2073c750-07c3-46e5-b411-e11f66de5313" width="300" height="300">
+<img src="https://github.com/wa07trai/Phys250/assets/134997977/2cab9dcc-16e7-487d-b792-b68e0097e68d" width="300" height="300">
+<img src="https://github.com/wa07trai/Phys250/assets/134997977/915936a4-d3e6-4faf-8f69-195b9e5603d7" width="300" height="300">
