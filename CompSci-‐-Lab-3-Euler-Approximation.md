@@ -240,6 +240,10 @@ plt.legend()
 ```
 
 # Figures
+
+Some points on these figures:
+
+
 ![download](https://github.com/wa07trai/Phys250/assets/134997977/2073c750-07c3-46e5-b411-e11f66de5313)
 ![download](https://github.com/wa07trai/Phys250/assets/134997977/2cab9dcc-16e7-487d-b792-b68e0097e68d)
 ![download](https://github.com/wa07trai/Phys250/assets/134997977/915936a4-d3e6-4faf-8f69-195b9e5603d7)
