@@ -9,6 +9,8 @@ In addition we had to answer the following questions:
 
 $$f(x) = f(a) + f'(a)(x - a) + \frac{f''(a)}{2!}(x - a)^2 + \frac{f'''(a)}{3!}(x - a)^3 + \cdots + \frac{f^{(n)}(a)}{n!}(x - a)^n + \cdots$$
 
+This is useful in calculating the value of an entire function at one single point specifically. 
+
 
 **What is the general form of the Euler method and why is this useful for approximating a solution to a differential equation?**  The principle behind Euler's method for approximating differential equations is that for each step size dt we approximate the differential function by forming a line between the previous x point and the current x point, which also corresponds to an initial y value and final y value. By decreasing the step size we are effectively increasing the accuracy of our approximation by decreasing the length of all these slopes. This is useful because it means we do not need an exact answer to the differential equation, but can approximate one if needed. The form is as follows:
 $$y_{n+1} = y_n + \Delta t \cdot f(t_n, y_n)$$
