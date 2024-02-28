@@ -15,7 +15,7 @@ if e = 0 the orbit becomes circular since the ratio of $\frac{b}{a}$ is equal to
 
 # Application in code
 
-Initialize:
+### Initialize:
 
 ```
 def initialize(x0,y0,x0_j,y0_j,v0x,v0y,v0x_j,v0y_j,tmax,dt):
@@ -34,4 +34,24 @@ I changed the input, return variables, and initial values of the initialize func
 
 The distance function remains the same since it is simply a difference between the x and y values for input.
 
-The calculate function should take into account the 
+### Calculate
+
+```
+
+```
+
+### make_plots
+
+### main
+
+* x0 =  1 (A.U.)
+* y0 =  0 (A.U.)
+* v0x = 0 (A.U./Yrs)
+* v0y =  2*math.pi (A.U./Yrs)
+* tmax = 12 (Yrs)
+* dt = .001 
+
+* x0_j =  5 (A.U.)
+* y0_j =  0 (A.U.)
+* v0x_j = 0 (A.U./Yrs)
+* v0y_j =  2*math.pi*5.2 (A.U./Yrs)
