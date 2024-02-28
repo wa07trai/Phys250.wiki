@@ -4,7 +4,7 @@ In this lab we used various plotting methods including histograms, 3D plots, sca
 ## Goals
 
 ***
-
+### Reading in data from a text file
 Plotting the magnitude and temperatures of stars, there is a labeled portion stating the range of White Dwarf stars within the plot. The axes are inverted. The way we are reading this data in is via a .txt file. We must be careful in selecting specific rows and columns to read in. What rows and columns you select to read in depend upon the "shape" of the data file.
 ```ruby
 # set the first column equal to temp in Kelvin
@@ -43,6 +43,8 @@ plt.text(6000,15,s='White Dwarfs',
 
 # the sequence around T=5000 and magnitude=0 are giants
 ```
+### Plotting with a color map
+
 This is the same plot except using the scatter plot system in MatPlotLib we can also add a color map that creates a gradient effect for the plotted points and helps with visualization.
 ```ruby
 plt.scatter(temp, mag, c=temp, cmap='gray')
@@ -55,6 +57,8 @@ plt.show()
 # and color code by the temperature of the star
 # note that c=mycolor is how you add color to the scatter plot.
 ```
+### Line on a polar axis
+
 This is actually a line plot on a polar axis, it appears to be a spiral shape because of the radial plot we are using.
 ```ruby
 # create an array of radial values, r, that range from 0 to 2 with 200 steps
@@ -77,6 +81,8 @@ ax.set_rticks([0.5, 1, 1.5, 2])  # Less radial ticks
 ax.set_rlabel_position(-22.5)  # Move radial labels away from plotted line
 ax.grid(True)
 ```
+### Functions of sine and cosine on a circular plot
+
 These are functions of sin and cos with inputs of various radial values plotted on a circular graph with angles and tick marks, plotting the data in this manner can be helpful with for visualization purposes.
 ```ruby
 # make another polar plot showing sine and cosine of theta
@@ -99,6 +105,8 @@ ax.plot(theta, r)
 ax.set_rticks([0.25, .5, .75,1])  # Less radial ticks
 ax.grid(True)
 ```
+### Entering in a picture into Google Colab and displaying it
+
 This code is showing the user how to enter a picture into a plot in Google Colab and also display it. You can do this quickly by accessing the side menu in Colab and copy/pasting the code for importing a picture.
 ```ruby
 # here we are downloading an image from the web using the linux tool wget
@@ -112,6 +120,8 @@ myimage = image.imread("Siena_Obs_3.jpg")
 
 plt.imshow(myimage)
 ```
+
+### histogram plot with STD plotted using a vertical line
 
 Simple histogram of Data with +/- STD and the mean of the data set plotted using a vertical line.
 ```ruby
@@ -130,6 +140,8 @@ v=y-x
 plt.axvline(z) # average + std
 plt.axvline(v)
 ```
+### Multipanel plot showing sine, cosine, and tangent
+
 Multipanel plot showing sine, cosine, tangent, and all three. This includes a way to zoom in (editing the plot axes)
 ```ruby
 x=np.linspace(0,2*np.pi,1000)
@@ -155,6 +167,8 @@ plt.plot(x,y2)
 plt.plot(x,y3)
 plt.ylim(-10,10)
 ```
+### Analytically determining the work function and planck's constant 
+
 This is a functional plot that tells us Planck's constant and also the work function. It shows the line of best for domain values of frequency and range values of voltage. This is useful if you want to analytically determine the value a variable in a function.
 ```ruby
 # enter your code here
@@ -187,6 +201,8 @@ print(work)
 print("Planck's constant:")
 print(h)
 ```
+### 3D plot
+
 A 3D plot showcasing an electric charge in a magnetic field perhaps moving in the z direction or across time. The magnetic field creates a spiraling effect on the charged particle.
 ```ruby
 fig = plt.figure()
@@ -199,6 +215,8 @@ x = np.cos(time)
 y = np.sin(time)
 plt.plot(x,y,time)
 ```
+### Random plot I chose
+
 This is a random plot
 ```ruby
 t = np.linspace(-10, 10, 100)
