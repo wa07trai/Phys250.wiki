@@ -54,4 +54,4 @@ The distance function remains the same since it is simply a difference between t
 * x0_j =  5 (A.U.)
 * y0_j =  0 (A.U.)
 * v0x_j = 0 (A.U./Yrs)
-* v0y_j =  2*math.pi*5.2 (A.U./Yrs)
+* v0y_j =  $2 \pi * 5.2 (A.U./Yrs)$
