@@ -5,12 +5,8 @@ In this lab we used various plotting methods including histograms, 3D plots, sca
 
 ***
 
-Plotting the magnitude and temperatures of stars, there is a labeled portion stating the range of White Dwarf stars within the plot. The axes are inverted.
+Plotting the magnitude and temperatures of stars, there is a labeled portion stating the range of White Dwarf stars within the plot. The axes are inverted. The way we are reading this data in is via a .txt file. We must be careful in selecting specific rows and columns to read in. What rows and columns you select to read in depend upon the "shape" of the data file.
 ```ruby
-!wget http://www-personal.umich.edu/~mejn/cp/data/stars.txt
-# check out the contents of your current directory using
-!ls
-star_data = np.loadtxt('stars.txt')
 # set the first column equal to temp in Kelvin
 temp = star_data[:,0]
 
@@ -35,30 +31,20 @@ plt.ylim(-5,20)
 # invert the x axis so that high lumonisities are on the left
 ax = plt.gca()
 ax.invert_xaxis()
-
-# invert the y axis because magnitudes are weird in that
-# brighter objects have lower magnitudes
 ax.invert_yaxis()
 
-# label your x and y axis
+
 plt.ylabel("Magnitude of Stars")
 plt.xlabel("Magnitude of Temperature")
 
-# the sequence in the lower left is white dwarfs
-
-# add a text label to show where the white dwarfs are
-# using plt.text()  (use help(plt.text) to learn how to use it.)
-#help(plt.text)
 plt.text(6000,15,s='White Dwarfs',
     horizontalalignment='left',
     verticalalignment='bottom')
 
 # the sequence around T=5000 and magnitude=0 are giants
-# add a label to show where the giants are using plt.text()
 ```
-This is the same plot except using the scatter plot system in MatPlotLib
+This is the same plot except using the scatter plot system in MatPlotLib we can also add a color map that creates a gradient effect for the plotted points and helps with visualization.
 ```ruby
-# plot again using the scatter plot command,
 plt.scatter(temp, mag, c=temp, cmap='gray')
 plt.ylabel("Magnitude of Stars")
 plt.xlabel("Temperature of Stars")
@@ -69,7 +55,7 @@ plt.show()
 # and color code by the temperature of the star
 # note that c=mycolor is how you add color to the scatter plot.
 ```
-Radial values plotted on a circular graph with various angles and tick marks 
+This is actually a line plot on a polar axis, it appears to be a spiral shape because of the radial plot we are using.
 ```ruby
 # create an array of radial values, r, that range from 0 to 2 with 200 steps
 r=np.linspace(0, 2, 200)
@@ -90,11 +76,8 @@ ax.set_rmax(2)
 ax.set_rticks([0.5, 1, 1.5, 2])  # Less radial ticks
 ax.set_rlabel_position(-22.5)  # Move radial labels away from plotted line
 ax.grid(True)
-
-ax.set_title("A line plot on a polar axis", va='bottom')
-plt.show()
 ```
-More developed version of the polar plot, except showcasing the behavior of sine and cosine
+These are functions of sin and cos with inputs of various radial values plotted on a circular graph with angles and tick marks, plotting the data in this manner can be helpful with for visualization purposes.
 ```ruby
 # make another polar plot showing sine and cosine of theta
 # let theta range from zero to 2 pi, with 200 steps
@@ -116,7 +99,7 @@ ax.plot(theta, r)
 ax.set_rticks([0.25, .5, .75,1])  # Less radial ticks
 ax.grid(True)
 ```
-This code is showing the user how to enter a picture into a plot and display it.
+This code is showing the user how to enter a picture into a plot in Google Colab and also display it. You can do this quickly by accessing the side menu in Colab and copy/pasting the code for importing a picture.
 ```ruby
 # here we are downloading an image from the web using the linux tool wget
 # the exclamation point tells us that this is a linux command
@@ -130,12 +113,8 @@ myimage = image.imread("Siena_Obs_3.jpg")
 plt.imshow(myimage)
 ```
 
-Simple histogram of Data with +-STD and the mean of the data set plotted using a vertical line.
+Simple histogram of Data with +/- STD and the mean of the data set plotted using a vertical line.
 ```ruby
-import statistics
-
-plt.figure(figsize=(8,6))
-
 gauss_values = np.random.normal(loc=0,size=2000)
 plt.hist(gauss_values)
 print("average value = {:.2f}".format(np.mean(gauss_values)))
@@ -150,13 +129,8 @@ v=y-x
 # add code to plot dotted vertical lines at
 plt.axvline(z) # average + std
 plt.axvline(v)
-# average - std
-# once your figure is set, try increasing the sample size
-# what happens to the mean and std as the sample size increases?
-
-#mean and standard deviation values start to decrease as sample size increase
 ```
-### Multipanel plot showing sine, cosine, tangent, and all three. Includes a way to zoom in (editing the plot axes)
+Multipanel plot showing sine, cosine, tangent, and all three. This includes a way to zoom in (editing the plot axes)
 ```ruby
 x=np.linspace(0,2*np.pi,1000)
 
@@ -164,7 +138,6 @@ y=np.sin(x)
 y2=np.cos(x)
 y3=np.sin(x)/np.cos(x)
 
-# Your code here
 plt.figure()
 plt.subplot(2,2,1)
 plt.plot(x,y)
@@ -182,7 +155,7 @@ plt.plot(x,y2)
 plt.plot(x,y3)
 plt.ylim(-10,10)
 ```
-### This is a functional plot that tells us Planck's constant and also the work function 
+This is a functional plot that tells us Planck's constant and also the work function. It shows the line of best for domain values of frequency and range values of voltage. This is useful if you want to analytically determine the value a variable in a function.
 ```ruby
 # enter your code here
 #read in code from website
@@ -214,10 +187,10 @@ print(work)
 print("Planck's constant:")
 print(h)
 ```
-### A 3D plot showcasing an electric charge in a magnetic field perhaps moving in the z direction or across time.
+A 3D plot showcasing an electric charge in a magnetic field perhaps moving in the z direction or across time. The magnetic field creates a spiraling effect on the charged particle.
 ```ruby
 fig = plt.figure()
-# this plot could descibe a charge moving in a magnetic field that is plotted with anouther dimension z or against the dimension time
+# this plot could descibe a charge moving in a magnetic field that is plotted with another dimension z or against the dimension time
 # keeping the projection = 3d
 # ctreates the 3d plot
 ax = plt.axes(projection = '3d')
@@ -225,10 +198,8 @@ time = np.linspace(0,10)
 x = np.cos(time)
 y = np.sin(time)
 plt.plot(x,y,time)
-
-# add your title here!
 ```
-### This is a random plot
+This is a random plot
 ```ruby
 t = np.linspace(-10, 10, 100)
 sig = 1 / (1 + np.exp(-t))
@@ -244,8 +215,6 @@ plt.xlabel("t")
 plt.legend(fontsize=14)
 plt.show()
 ```
-
-
 
 ## Figures & Plots
 ![download (2)](https://github.com/wa07trai/Phys250/assets/134997977/16a90d5d-82fc-4a54-a862-6ea8cafe0c79)
