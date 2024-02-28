@@ -17,13 +17,13 @@ if e = 0 the orbit becomes circular since the ratio of $\frac{b}{a}$ is equal to
 
 Initialize:
 
-'''
+```
 def initialize(x0,y0,x0_j,y0_j,v0x,v0y,v0x_j,v0y_j,tmax,dt):
 .
 .
 .
 return time, x, y, x_j, y_j, vx, vy, vx_j, vy_j
-'''
+```
 
 I changed the input, return variables, and initial values of the initialize function to take into account the new variables for Jupiter. 
 
