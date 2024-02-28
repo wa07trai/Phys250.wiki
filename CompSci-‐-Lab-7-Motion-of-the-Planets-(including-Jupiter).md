@@ -22,6 +22,11 @@ def initialize(x0,y0,x0_j,y0_j,v0x,v0y,v0x_j,v0y_j,tmax,dt):
 .
 .
 .
+  x[0]=x0
+  y[0]=y0
+  vx[0]=v0x
+  vy[0]=v0y
+
 return time, x, y, x_j, y_j, vx, vy, vx_j, vy_j
 ```
 
