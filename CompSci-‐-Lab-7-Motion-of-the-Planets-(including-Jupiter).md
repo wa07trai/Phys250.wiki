@@ -3,8 +3,10 @@ In this lab we modeled the motion of Earth around the Sun and also included the 
 
 # Equations
 $v=\frac{distance}{time}=\frac{2\pi r}{T}$
-eccentricity=$e=\frac{c}{a}=\sqrt{1-\frac{b}{a}^2}$
-if e = 0 the orbit becomes circular since the ratio of \frac{b}{a} is equal to 1 
+
+$eccentricity=e=\frac{c}{a}=\sqrt{1-\frac{b}{a}^2}$
+
+if e = 0 the orbit becomes circular since the ratio of $\frac{b}{a}$ is equal to 1 
 
 
 
