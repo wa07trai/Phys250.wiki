@@ -34,13 +34,10 @@ def course_grade(hw,quiz,mid,final_proj,exam):
   return overall
 ```
 ### Calculating Air Resistance Value
-In order to include air resistance in our calculation we first have to calculate the actual value of the coefficient of air resistance, $B_2$. The equation for air resistance is as follows:
+In order to include air resistance in our calculation we first have to determine the actual value of the coefficient of air resistance, which is a value that will vary depending upon factors such as our projectile's area, the density of the air, and C, the drag coefficient, which is typically determined experimentally. The equation for $B_2$ can be derived from this original equation for $F_drag$, $ F_{drag} = C \rho A v^2  = B_2 v^2$, which becomes, $C \rho A  = B_2$
 
-$F_drag = C \rho A v**2 = B_2 v**2$
-
-The conversion of this equation into actual code is as follows:
-
-```ruby
+...And here is the conversion of this equation into python code:
+```
 v=math.sqrt(v0x**2+v0y**2)
 rho =5
 B2=.5*(math.pi*r**2)*rho
@@ -73,7 +70,7 @@ def x_acceleration(B2,vx,m):
 ```
 
 ### The Calculate Function
-The calculate function will append appropriate values of position in x & y as well as velocity in x & y. But we need to ensure that the acceleration function will stop once the projectile hits the ground. In order to do this we use a while statement such that the loop will repeat until y >= 0. 
+The calculate function will append appropriate values of position in x & y as well as velocity in x & y. But we need to ensure that the acceleration function will stop once the projectile hits the ground. In order to do this we use a while statement such that the loop will repeat _while_ y >= 0. 
 
 ```ruby
 def calculate(x0, y0, v0x, v0y, dt, B2, m):
@@ -93,7 +90,7 @@ def calculate(x0, y0, v0x, v0y, dt, B2, m):
     return t, x, y, vx, vy
 ```
 
-The initial values for this calculation are as follows:
+...and the initial values for all these calculations are as follows:
 * m=20
 *r=0.0762
 *g=-9.8
@@ -107,7 +104,7 @@ The initial values for this calculation are as follows:
 
 these were the results of this particular set of values:
 ![download](https://github.com/wa07trai/Phys250/assets/134997977/3bb43f2a-696e-43a3-8754-38a0657dd2db)
-
+We can see that for these plots there is a notable effect of air resistance on the behavior of the projectile. The plots for velocity indicate that for higher velocity values, the projectile's acceleration will start to slow. For lower values this is not as apparent but we can see that a curve is formed in the mid to right-most domain of the plot. If this is not very visually clear, the dot markers are a slightly stronger indicator that the speed is not accelerating as much since the dot's resemble a motion diagram.
 
 ### Altering Range With Theta
 The benefit of having a coded program like this is that it's very easy to simulate a large number of different scenarios very quickly, so for instance if you want to see the affects of changing theta, the launch angle, you can simply use np.arrange to set up a list of values for theta then you can read off those values using a for loop and plot each value. 
@@ -134,6 +131,6 @@ I am excluding the plotting code, but it is just simple subplots with labels, ti
 ### Summary Questions
 
 **How does the range vary with the initial angle of the projectile?**
-As angle is increased the range increases, lower angles result in a greater x-range but a smaller y-range.
+As angle is increased the range increases, but at approximately somewhere in between 30 and 45 degrees this increase in theta will actually produce lower values for the distance. This is different behavior than what we have seen before, with the neglect of air resistance. We know that 45 degrees is the optimal angle for distance, but here that is not the case.
 
 **Compare the range values for with and without air resistance.**
