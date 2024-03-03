@@ -34,7 +34,7 @@ def course_grade(hw,quiz,mid,final_proj,exam):
   return overall
 ```
 ### Calculating Air Resistance Value
-In order to include air resistance in our calculation we first have to determine the actual value of the coefficient of air resistance, which is a value that will vary depending upon factors such as our projectile's area, the density of the air, and C, the drag coefficient, which is typically determined experimentally. The equation for $B_2$ can be derived from this original equation for $F_drag$, $ F_{drag} = C \rho A v^2  = B_2 v^2$, which becomes, $C \rho A  = B_2$
+In order to include air resistance in our calculation we first have to determine the actual value of the coefficient of air resistance, which is a value that will vary depending upon factors such as our projectile's area, the density of the air, and C, the drag coefficient, which is typically determined experimentally. The equation for $B_2$ can be derived from this original equation for $F_{drag}$ , $F_{drag} = C \rho A v^2  = B_2 v^2$ , which becomes, $C \rho A  = B_2$
 
 ...And here is the conversion of this equation into python code:
 ```
