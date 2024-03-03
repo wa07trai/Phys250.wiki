@@ -98,9 +98,110 @@ newPosition[1]
 In this section of the lab we plot the motion of a mass on a spring using our analytically determined function, this time we plot for many cycles and see that our analytic solution is not accurate to our model and that we need to employ a new method to match the two once again. 
 
 ### Initialize 
+
+we should initialize a value for acceleration, which will be dependent upon k, m, and dx.
+
+This formula for acceleration:
+$a= \frac{-k}{m*dx}$
+
+Is easily converted into this python:
+```ruby
+def acceleration(k,m,dx):
+  """
+  description: This function takes in k m and dx and calculates the acceleration value by relating the force of a spring to the spring constant and the displacement.
+  This is based of Hookes Law
+
+  parameters: (k,m,dx)
+
+  return:
+  acceleration of the spring
+  """
+  a=-k/m*dx
+  return a
+```
+
+next we need to set up the initial values for position and velocity arrays as well as the arrays themselves.
+
+```ruby
+def initialize(x0,v0,tmax,dt):
+  nsteps = int(tmax/dt)
+
+  t=np.zeros(nsteps)
+  xpos=np.zeros(nsteps)
+  xvel=np.zeros(nsteps)
+
+  xpos[0]=x0
+  xvel[0]=v0
+
+  """
+  description: This function takes in x0,v0,tmax,and dt and calculates the time position and velocity arrays, initializing them using np.zeros and nsteps , it uses euler approximation
+  in order to calculate the next value for positiion or velocity at time dt by adding the previous value
+
+  parameters: x0,v0,tmax,dt
+
+  return:t,x,v
+
+  """
+  return t,xpos,xvel
+```
+
 ### Calculate
+This is the calculate function it calculates the position values by referring to the previous value of velocity
+ 
+```ruby
+def calculate(t,xpos,xvel,k,m,dt):
+  """
+  description: This function takes in the inputs and returns a calculated array for position and velocity based off the formula for motion on a spring. It uses the euler method
+  to approximate these values calculating acceleration such that it is always accelerating the object opposite the direction of motion
+
+  parameters:(t,xpos,xvel,k,m,dt
+
+  return: time, xpos, and xvel
+  """
+  #f=-kx
+  #a=(-kx)/m
+  xeq=0
+
+  for i in range(1, len(t)):
+        dx = xpos[i-1]
+
+        t[i] = t[i-1] + dt
+        xvel[i] = xvel[i-1] + acceleration(k, m, dx) * dt
+        xpos[i] = xpos[i-1] + xvel[i-1] * dt
+  return t,xvel,xpos
+```
+
 ### Main Program
+These will be the values for our model:
+
+* x0 = 0.06458216551506868
+* v0 = 0.24000048637390137
+* A =.085
+* m =.1
+* T =1.25
+* dt = T/100
+* tmax =5*T
+* omega=(2*math.pi)/T
+* k= (omega**2)*m
+* A=.085
+* phi=math.pi/4
+
+This is the plot of our model:
+![download](https://github.com/wa07trai/Phys250/assets/134997977/8476a833-3975-48d5-b1e1-35a57af665b1)
+
+Clearly there is an issue with our analytic solution (NOTE: I accidentally labeled wrong analytic should be experimental), since the solution we found is now increasing in amplitude as time passes.
+
+More specifically if we check with the equation for energy of mass on a spring:
+
+$E = \frac{1}{2}m v_x^2 + \frac{1}{2} k x^2$
+
+We can see that as the amplitude is increasing the overall energy of the system is increasing.
+
 ### The Euler-Cromer Solution
+In order to fix this issue we must use a new method of calculation, the Euler-Cromer method, which takes the current value of velocity, not the previous value, and uses that instead to calculate the new position for the position array.
+```ruby
+xpos[i] = xpos[i-1] + xvel[i] * dt
+```
 
 ![download](https://github.com/wa07trai/Phys250/assets/134997977/0349a9e7-377b-4c68-8910-4316330fc6c1)
 ![download](https://github.com/wa07trai/Phys250/assets/134997977/b2fb2a46-8c78-444b-a1ff-1ca24767481b)
