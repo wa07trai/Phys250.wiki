@@ -37,7 +37,7 @@ def course_grade(hw,quiz,mid,final_proj,exam):
 In order to include air resistance in our calculation we first have to determine the actual value of the coefficient of air resistance, which is a value that will vary depending upon factors such as our projectile's area, the density of the air, and C, the drag coefficient, which is typically determined experimentally. The equation for $B_2$ can be derived from this original equation for $F_{drag}$ , $F_{drag} = C \rho A v^2  = B_2 v^2$ , which becomes, $C \rho A  = B_2$
 
 ...And here is the conversion of this derivation of $B_2$ into python code:
-```
+```ruby
 v=math.sqrt(v0x**2+v0y**2)
 rho =5
 B2=.5*(math.pi*r**2)*rho
