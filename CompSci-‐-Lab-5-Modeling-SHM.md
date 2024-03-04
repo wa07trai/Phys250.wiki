@@ -208,8 +208,9 @@ In order to fix this issue we must use a new method of calculation, the Euler-Cr
 ```ruby
 xpos[i] = xpos[i-1] + xvel[i] * dt
 ```
-
-![download](https://github.com/wa07trai/Phys250/assets/134997977/0349a9e7-377b-4c68-8910-4316330fc6c1)
+...and using this method results in the following graph:
 ![download](https://github.com/wa07trai/Phys250/assets/134997977/b2fb2a46-8c78-444b-a1ff-1ca24767481b)
+
+It's not very clear but both my analytic solution and data are plotted extremely closely on top of one another.
 
 
