@@ -111,14 +111,20 @@ The graph above shows a slight modification to the initial y velocity value, +1,
 
 Slowing down our initial orbital velocity creates another interesting graph. Most notably, we can see that the frequency with which the Earth is approaching a moving away from the sun is increased significantly 
 
+
+
+
 ![download](https://github.com/wa07trai/Phys250/assets/134997977/a98fc58c-9102-4460-8bfc-590100353153)
+
+
+The above graph is a test of our model's stability over multiple orbits. If the model is stable then we will have a fairly consistent result for radius as the points will be plotted on top of one another.
 
 ### Questions
 
 ***
 
 ### Question 1
-**Describe the Earth's orbit.  How does the radius change with time?  How does the magnitude of the velocity or speed change with time?**
+**Describe the Earth's orbit.  How does the radius change with time?  How does the magnitude of the velocity or speed change with time?** For the first plot, the radius does not change at all, it remains a perfect circle. The total magnitude of the velocity doesn't change either since the model has no specific perihelion in it's orbit.
 
 ### Question 2
 
@@ -149,4 +155,8 @@ The orbit does not stay stable when using the euler method, it actually increase
 
 ### Comparison of Euler-Cromer vs Euler
 
+Let's observe how the Euler method will behave over long periods of time for this model.
+![download](https://github.com/wa07trai/Phys250/assets/134997977/78c0a753-78cc-4acd-8823-60057b34334c)
+
+We can see here that the radius of the orbit is gradually increasing meaning that the system is gaining potential energy, when it really should remain in a stable orbit.
 
