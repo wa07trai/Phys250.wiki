@@ -124,15 +124,25 @@ Slowing down our initial orbital velocity creates another interesting graph. Mos
 
 **Describe what happens to the Earth's orbit when you increase the initial velocity.  Describe how the distance between the Earth and Sun changes with time.  Describe how the Earth's speed changes with time. What is the relationship between speed and distance from the Sun?**
 
+As you increase the initial velocity the orbit becomes more elliptical. The distance from the sun is greatest when the earth is on either side of the ellipse and decreases as x goes to 0 from either the left or the right of the plot. Earth's speed is greatest when it is not turning around on either corner of the ellipse, it moves faster on the flatter portion where the rate of y values changing in relation to x values is smallest. Comparing the two graphs we see that when r is smallest the total velocity will be greatest and when the distance is greatest the total velocity will be smallest.
+
 **Describe what happens to the Earth's orbit when you decrease the initial velocity. Describe how the distance between the Earth and Sun changes with time.  Describe how the Earth's speed changes with time. What is the relationship between speed and distance from the Sun?**
+
+Likewise we see the same behavior when the velocity is decreased it also produces an elliptical shape exhibiting the same behavior, except the frequency of the Earth approaching or moving away from the Sun increases.
 
 **Kepler's 1st Law states that the planets orbit the Sun in elliptical orbits, with the Sun at one of the foci.  Are your modeling results consistent with Kepler's 1st Law?  What determines if a planet or other solar system body orbits in a circular or elliptical orbit?**
 
+My modeling results appear consistent with Kepler's first law. The determining factor for whether a planet orbits in a circular or elliptical orbit appears to be it's velocity. It must be precisely a factor of the specific value of 2*pi*n in order to be a circular orbit.
+
 **Kepler's 2nd Law states that planets sweep out equal area in equal time.  This means that planets travel faster when they are closer to the Sun, and slower when they are further from the Sun.  Are your modeling results consistent with Kepler's 2nd Law?**
+
+My results also demonstrate Kepler's 2nd law, since the velocity graph is showing that the velocity of the Earth increases when it approaches the Sun, and decreases when it is furthest from the Sun.
 
 ### Question 3
 
 **Does the orbit stay stable?  If the orbit stays stable, then the points from multiple orbits will fall on top of each other.**
+
+The orbit does not stay stable when using the euler method, it actually increases the radius of the orbit over time, and means that they system is gaining energy. The radius increases and the speed will slowly decrease. This would be consistent with the modeling results for a pendulum on a spring, in which the energy of the system gradually increased. With these results it is clear that the euler method is not an appropriate choice for modeling planetary motion over long periods of time.
 
 ***
 
