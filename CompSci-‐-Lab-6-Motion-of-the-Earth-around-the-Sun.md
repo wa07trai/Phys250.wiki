@@ -38,16 +38,15 @@ def calculate(time, x, y, vx, vy, dt, cromer=True):
     for i in range(1, len(time)):
         time[i] = time[i-1] + dt
         r_se = math.sqrt(x[i-1]**2 + y[i-1]**2)
-        if cromer==True:
-            vx[i] = vx[i-1] - (4 * math.pi**2 * x[i-1]) / (r_se**3) * dt
-            vy[i] = vy[i-1] - (4 * math.pi**2 * y[i-1]) / (r_se**3) * dt
-        else:
-            vx[i] = 0.0
-            vy[i] = 0.0
-            vx[i] = vx[i-1]
-            vy[i] = vy[i-1]
-        x[i] = x[i-1] + vx[i] * dt
-        y[i] = y[i-1] + vy[i] * dt
+        vx[i] = vx[i-1] - (4 * math.pi**2 * x[i-1]) / (r_se**3) * dt
+        vy[i] = vy[i-1] - (4 * math.pi**2 * y[i-1]) / (r_se**3) * dt
+
+    if cromer == True:
+      x[i]= x[i-1] + vx[i] * dt
+      y[i]= y[i-1] + vy[i] * dt
+    else:
+      x[i]= x[i-1] + vx[i-1] * dt
+      y[i]= y[i-1] + vy[i-1] * dt
     return time, x, y, vx, vy
 ```
 
