@@ -103,7 +103,8 @@ def calculate(x0, y0, v0x, v0y, dt, B2, m):
 * dt = .2
 
 these were the results of this particular set of values:
-![download](https://github.com/wa07trai/Phys250/assets/134997977/3bb43f2a-696e-43a3-8754-38a0657dd2db)
+![download](https://github.com/wa07trai/Phys250/assets/134997977/27ef4980-4734-4270-8498-73ca3a96b64a)
+
 We can see that for these plots there is a notable effect of air resistance on the behavior of the projectile. The plots for velocity indicate that for higher velocity values, the projectile's acceleration will start to slow. For lower values this is not as apparent but we can see that a curve is formed in the mid to right-most domain of the plot. If this is not very visually clear, the dot markers are a slightly stronger indicator that the speed is not accelerating as much since the dot's resemble a motion diagram.
 
 ### Altering Range With Theta
