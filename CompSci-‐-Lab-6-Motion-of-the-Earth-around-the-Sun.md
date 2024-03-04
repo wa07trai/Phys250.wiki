@@ -35,27 +35,19 @@ We now need to calculate the actual values for the x,y, vx, and vy arrays using 
 The calculate function is as follows:
 ```ruby
 def calculate(time, x, y, vx, vy, dt, cromer=True):
-
     for i in range(1, len(time)):
-
         time[i] = time[i-1] + dt
-
         r_se = math.sqrt(x[i-1]**2 + y[i-1]**2)
-
         if cromer==True:
             vx[i] = vx[i-1] - (4 * math.pi**2 * x[i-1]) / (r_se**3) * dt
             vy[i] = vy[i-1] - (4 * math.pi**2 * y[i-1]) / (r_se**3) * dt
         else:
-
             vx[i] = 0.0
             vy[i] = 0.0
-
             vx[i] = vx[i-1]
             vy[i] = vy[i-1]
-
         x[i] = x[i-1] + vx[i] * dt
         y[i] = y[i-1] + vy[i] * dt
-
     return time, x, y, vx, vy
 ```
 
