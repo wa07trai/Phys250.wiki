@@ -128,10 +128,11 @@ for i in theta0_deg:
 I am excluding the plotting code, but it is just simple subplots with labels, title, and legends.
 ![download](https://github.com/wa07trai/Phys250/assets/134997977/85d780f1-e57d-4177-8497-4a14067a83ed)
 
+This is the main plot.
+![download](https://github.com/wa07trai/Phys250/assets/134997977/9d83f52d-c21c-4ac8-aff7-38d1ff2607ea)
 
-### Summary Questions
+
+### Summary Question
 
 **How does the range vary with the initial angle of the projectile?**
 As angle is increased the range increases, but at approximately somewhere in between 30 and 45 degrees this increase in theta will actually produce lower values for the distance. This is different behavior than what we have seen before, with the neglect of air resistance. We know that 45 degrees is the optimal angle for distance, but here that is not the case.
-
-**Compare the range values for with and without air resistance.**
