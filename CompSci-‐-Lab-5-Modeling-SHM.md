@@ -20,6 +20,10 @@ The variables and all their relevant info are included below.
 
 In order to determine what our plot looked like for the real-life motion tracked mass on a spring we needed to first record the spring oscillating up and down with a motion sensor, then record the data in a formatted text document, then read the data in according to it's structure.
 
+The following was our setup for the motion tracking:
+![0](https://github.com/wa07trai/Phys250/assets/134997977/ee106351-efed-4606-a47d-e3fd47369ef7)
+
+
 The following code shows this process:
 ```ruby
 from google.colab import files
