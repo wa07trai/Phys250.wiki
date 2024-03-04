@@ -33,7 +33,7 @@ def distance(x,y):
 We now need to calculate the actual values for the x,y, vx, and vy arrays using a calculate function, which will also append the values to the initialized arrays.
 
 The formula we will be basing our calculate function off is
-$V_x,y =v+ \frac{4 \pi^2 * x/y}{r_{se} ^3}$
+$V_{x,y} =v+ \frac{4 \pi^2 * x/y}{r_{se} ^3}$
 
 The calculate function is as follows:
 ```ruby
