@@ -20,7 +20,7 @@ The initialize function is used to initialize arrays for x,y,vx,vy, and time. Th
 ```
 Since we will be using values of radius in our plots and calculations we should write a function to convert x and y values into radius, r. We can accomplish this via this equation for overall magnitude:
 
-$\sqrt{x^2+y^2}$
+$radius = \sqrt{x^2+y^2}$
 
 Converted into code it is written as:
 ```ruby
