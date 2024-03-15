@@ -55,13 +55,12 @@ def mygauss(x,mean,sigma):
   fx=(1/(np.sqrt(2*math.pi)*sigma))*np.exp((-1/2)*(x-mean/sigma)**2)
   return fx
 ```
-<div style="display: flex; justify-content: space-between;">
-    <img src="https://github.com/wa07trai/Phys250/assets/134997977/04083f46-2851-43ac-ba71-ad6b0d51929a" alt="Image 1" style="width: 30%;">
-    <img src="https://github.com/wa07trai/Phys250/assets/134997977/f03bc57a-96f2-4681-b729-bc2297dbc3f0" alt="Image 2" style="width: 30%;">
-    <img src="https://github.com/wa07trai/Phys250/assets/134997977/8cdadda1-c491-4f9e-9594-3d6fd4af8594" alt="Image 3" style="width: 30%;">
-</div>
 
-
+<p float="left">
+  <img src="https://github.com/wa07trai/Phys250/assets/134997977/8cdadda1-c491-4f9e-9594-3d6fd4af8594" width="100" />
+  <img src="https://github.com/wa07trai/Phys250/assets/134997977/f03bc57a-96f2-4681-b729-bc2297dbc3f0" width="100" /> 
+  <img src= "https://github.com/wa07trai/Phys250/assets/134997977/04083f46-2851-43ac-ba71-ad6b0d51929a" width="100" />
+</p>
 
 When plotting this function for various values of sigma, we can see that as the domain between the lower bound to the upper bound increases the function gets sharper.
 
