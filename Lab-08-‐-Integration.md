@@ -57,9 +57,9 @@ def mygauss(x,mean,sigma):
 ```
 
 <p float="left">
-  <img src="https://github.com/wa07trai/Phys250/assets/134997977/8cdadda1-c491-4f9e-9594-3d6fd4af8594" width="100" />
-  <img src="https://github.com/wa07trai/Phys250/assets/134997977/f03bc57a-96f2-4681-b729-bc2297dbc3f0" width="100" /> 
-  <img src= "https://github.com/wa07trai/Phys250/assets/134997977/04083f46-2851-43ac-ba71-ad6b0d51929a" width="100" />
+  <img src="https://github.com/wa07trai/Phys250/assets/134997977/8cdadda1-c491-4f9e-9594-3d6fd4af8594" width="230" />
+  <img src="https://github.com/wa07trai/Phys250/assets/134997977/f03bc57a-96f2-4681-b729-bc2297dbc3f0" width="230" /> 
+  <img src= "https://github.com/wa07trai/Phys250/assets/134997977/04083f46-2851-43ac-ba71-ad6b0d51929a" width="230" />
 </p>
 
 When plotting this function for various values of sigma, we can see that as the domain between the lower bound to the upper bound increases the function gets sharper.
