@@ -31,21 +31,14 @@ Y=fft(y)
 
 n=len(t)
 
-power = np.abs(Y[0:int(n/2)])/(n/2+1)# the power                      
-# the following code converts the time array to a frequency array
+power = np.abs(Y[0:int(n/2)])/(n/2+1)                      
 TMAX = (t[1]-t[0])*(n-1)
-df = 1/TMAX # this is the lowest frequency we can sample
+df = 1/TMAX
 frequency=np.arange(int(n/2))*df
 '''ruby
-
-# create a figure showing power versus frequency
 plt.plot(frequency, power, 'bo', markersize=10)
-
-
-# label the axes
 plt.xlabel('Frequency (Hz)')
 plt.ylabel('Power (W)')
-# add a grid using plt.grid()
 plt.grid()
 
 period= 1/frequency
@@ -81,8 +74,8 @@ Using odd fundamentals harmonics for our cosine waves we can sum together 50 cos
 The code for that is as follows:
 
 '''ruby
-T = 1# Period is 1 sec
-a0 = 1 # no DC offset
+T = 1
+a0 = 1 
 w0 = 2*np.pi/T
 time=np.linspace(0,4*T,100)
 sumy=np.zeros(len(time))
