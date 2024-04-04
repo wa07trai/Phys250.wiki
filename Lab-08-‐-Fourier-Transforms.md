@@ -26,7 +26,7 @@ The following code takes the sum wave, performs a Fourier Transform on it (via t
 
 The behavior of the code is that the "n" variable takes the length of the array at a discrete time interval, or in this case, however long the domain of the input wave is.
 
-'''
+'''ruby
 Y=fft(y)
 
 n=len(t)
@@ -36,7 +36,7 @@ power = np.abs(Y[0:int(n/2)])/(n/2+1)# the power
 TMAX = (t[1]-t[0])*(n-1)
 df = 1/TMAX # this is the lowest frequency we can sample
 frequency=np.arange(int(n/2))*df
-
+'''ruby
 
 # create a figure showing power versus frequency
 plt.plot(frequency, power, 'bo', markersize=10)
@@ -80,7 +80,7 @@ From this we can clearly identify that the period for highest sunspot activity o
 Using odd fundamentals harmonics for our cosine waves we can sum together 50 cosine waves which will add their amplitudes together to approximate the shape of a square wave, the more waves that are added the better the approximation.
 The code for that is as follows:
 
-''' 
+'''ruby
 T = 1# Period is 1 sec
 a0 = 1 # no DC offset
 w0 = 2*np.pi/T
@@ -98,7 +98,7 @@ It simply sets up the period, value for angular frequency and then adds together
 
 ## Part 5 Analyzing Sound of Musical Instruments
 
-This next section highlights the reason why different types of instruments produce a different sound while playing the same note. 
+This next section highlights the reason why different types of instruments produce a different sound while playing the same note.  
 
 First read in the data, then using the code for the Fourier Transform.
 
