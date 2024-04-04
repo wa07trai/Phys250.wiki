@@ -6,7 +6,7 @@ In this lab we looked at ways of analyzing and simplifying summed waves via a Fo
 ## Part 1 Sum Waves
 
 The following is the general form of a wave function:
-$$ f(t) = A cos(\omega t + \phi) $$
+$$f(t) = A cos(\omega t + \phi)$$
 
 The components are as follows:
 * A  Amplitude How far the spring moves in y-dir'n, up or down 
