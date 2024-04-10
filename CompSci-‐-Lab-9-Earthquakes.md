@@ -60,14 +60,18 @@ This plot is the same as the prior three plots for acceleration, velocity, and d
 
 
 ## Part 3 Recommended Changes to Constructing Buildings
-Based on this, what size buildings would resonate if another similar earthquake struck near Mexico City?
 
-What changes, if any, would you recommend to the building code regarding the construction of new multistory buildings? Justify your response.
+The following is an equation the relates resonant frequency to the height/number of stories a building is.
+
+$$f_0 = \frac{10}{N_{stories}}$$
+
+This is useful because it tells us that for earthquakes with low frequencies as the largest amplitude, they will affect taller buildings. Likewise for earthquakes that have high amplitude, high frequencies they will effect smaller buildings. 
+
+According to the data, the frequency spike for the Mexico City Earthquakes of 1985 is ~.5Hz, so therefore the size buildings this earthquake would affect according to the re-arranged equation $$N_{stories}= \frac{10}{f_0}$$ would be in the range of approximately 20 stories high.
+
+In order to mitigate the risks of a disaster like this happening again, I would suggest adding reinforcing cross bars to the lower portion of the building, which reduces the main risk of swaying. I would also consider shock dampeners.
 
 ## Part 4 Summary of Results
-provide context - why are we analyzing the seismic data from the Mexico City earthquake?
-summarize what you did, including the data that you used
-summarize what you found
-make recommendations for any adjustments to the builing code for Mexico City and the surrounding area
+In summary, we are analyzing the data from the 1985 Mexico City earthquake, along with general seismic activity because the Fourier transform technique is very well suited for analysis of seismic activity, we can break apart a wave into individual components, we can see similar frequency patterns across acceleration, velocity, and displacement, and determine, based on seismic data, with location and magnitudes, whether we should consider adding reinforcing structures to our buildings. Computationally, we read in data, visualized using a histogram, took a Fourier transform of the main earthquake that hit Mexico City, plotted acceleration, velocity, and displacement vs time and frequency, and used a relationship between frequency and number of stories in order to determine the height of the buildings the earthquake frequencies affected.
 
 
