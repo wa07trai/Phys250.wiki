@@ -15,7 +15,7 @@ Then using a scatter plot we'll plot the data and see a map of where all these e
 
 `plt.scatter(longitude, latitude, s=equakes['mag'])`
 Which produces this plot:
-<img src= "https://github.com/wa07trai/Phys250/assets/134997977/ea8c3bfd-b6ae-44ec-a231-4ae1207566bb" alt="download" width="300">
+![download](https://github.com/wa07trai/Phys250/assets/134997977/ea8c3bfd-b6ae-44ec-a231-4ae1207566bb)
 
 Next we want to graph the distribution of magnitudes, the best way to visualize this is using a histogram. First we need to create an array for the bins of the histogram, which will range from 2.0 - 8.5 in magnitude. Use np.arange to create this array. Then also use the logarithmic scale for the range since the number of earthquakes occurring throughout the time range are exceedingly large.
 ```
