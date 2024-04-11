@@ -1,4 +1,4 @@
-In this lab we plotted positions of earthquakes using a scatter plot, calculated the magnitude of various earthquakes with a histogram, we analyzed seismic wave data by checking the frequency spectrum, while also using the Nyquist frequency for a Fourier Transform. 
+In this lab we plotted positions of earthquakes using a scatter plot, calculated the magnitude of various earthquakes with a histogram, analyzed seismic wave data by checking the frequency spectrum, and also used the Nyquist frequency for a Fourier Transform. 
 
 ## Goals
 
