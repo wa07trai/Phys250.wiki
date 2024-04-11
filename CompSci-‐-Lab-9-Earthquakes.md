@@ -40,7 +40,7 @@ This produces .01%, meaning it is rare for earthquakes of this magnitude to occu
 ## Part 2
 Plotting various components vs time. After reading in the data from the text file I plotted the displacement, velocity, and acceleration vs time to form a better understanding of the motion of the earthquakes.   
 
-For this graph, I noted an oscillation of approximately
+For this graph, I noted an oscillation of approximately 2 seconds.
 
 <img src="https://github.com/wa07trai/Phys250/assets/134997977/e0eb0920-f455-40c9-9e88-f182d20e12a3" alt="download" width="300">
 
