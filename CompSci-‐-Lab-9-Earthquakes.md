@@ -52,7 +52,7 @@ Across all these plots I noted that the max amplitude was consistently peaking a
 
 When converting the range of frequencies into a range of periods, via the equation $$f=\frac{1}{T}$$, in doing so we see that the period is equal to 2 seconds.
 
-<img src="https://github.com/wa07trai/Phys250/assets/134997977/e3ca900a-5c33-4d1c-8190-f7fae800fb87" alt="download" width="300"
+<img src="https://github.com/wa07trai/Phys250/assets/134997977/e3ca900a-5c33-4d1c-8190-f7fae800fb87" alt="download" width="300">
 
 This plot is the same as the prior three plots for acceleration, velocity, and displacement, but using a Nyquist frequency domain instead.
 
