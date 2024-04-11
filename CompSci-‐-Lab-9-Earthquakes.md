@@ -3,7 +3,7 @@ In this lab we plotted positions of earthquakes using a scatter plot, calculated
 ## Goals
 
 ## Part 0
-In this lab, we begin by defining concepts related to time-domain data. Time-domain data, represented as $$y(t)$$, represents the amplitude of displacement or intensity over time. This data is typically characterized by the number of points (N) and the time step $$\Delta t$$. Next, we consider frequency, identifying the maximum frequency $$f_{max}$$ as the inverse of the time step $$1/\Delta t$$. We also introduce the Nyquist frequency $$f_{Nyquist}$$, which represents the maximum measurable frequency and is calculated as half of $$f_{max}$$. By applying the Fourier transform using the fft function from the np.fft numpy module, we obtain a complex scalar of length N denoted as $$Y(f)$$. This value allows us to determine the amplitude of different frequency components.
+In this lab, we begin by defining concepts related to time-domain data. Time-domain data, represented as $y(t)$, represents the amplitude of displacement or intensity over time. This data is typically characterized by the number of points (N) and the time step $\Delta t$. Next, we consider frequency, identifying the maximum frequency $f_{max}$ as the inverse of the time step $1/\Delta t$. We also introduce the Nyquist frequency $f_{Nyquist}$, which represents the maximum measurable frequency and is calculated as half of $f_{max}$. By applying the Fourier transform using the fft function from the np.fft numpy module, we obtain a complex scalar of length N denoted as $Y(f)$. This value allows us to determine the amplitude of different frequency components.
 
 ## Part 1
 
