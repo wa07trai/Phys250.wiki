@@ -46,7 +46,9 @@ def randomwalker(Nsteps=100,stepsize=1):
   return x
 ```
 ![download](https://github.com/wa07trai/Phys250/assets/134997977/a54e65ea-f47d-4878-a8dc-14487f4cb392)
+
 And the following plot shows two random walkers:
+
 ![download](https://github.com/wa07trai/Phys250/assets/134997977/d895f69f-b91f-495a-b05e-f763fbb5caee)
 
 The average of the square of the distance, shows that a greater slope is correlated to a larger step size. 
