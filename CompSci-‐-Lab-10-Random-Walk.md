@@ -30,7 +30,7 @@ plt.ylabel("Range")
 ```
 ![download](https://github.com/wa07trai/Phys250/assets/134997977/3a048178-f8bb-45c8-b320-9ae62444f53d)
 
-# Part 1
+# Part 1 1D Random Walk
 
 The following is the code for the random walker in 1D, it moves either left or right 1 unit.
 ```ruby
@@ -52,7 +52,8 @@ And the following plot shows two random walkers:
 ![download](https://github.com/wa07trai/Phys250/assets/134997977/d895f69f-b91f-495a-b05e-f763fbb5caee)
 
 The average of the square of the distance, shows that a greater slope is correlated to a larger step size. 
-# Part 2
+
+# Part 2 2D Random Walk
 
 In the next part, we modeled the position in two dimensions:
 
@@ -74,7 +75,7 @@ It takes a random angle based on cosine and sine, and appends it to the list of 
 ![download](https://github.com/wa07trai/Phys250/assets/134997977/270c6aef-164d-455b-bb72-2622daa04561)
 
 
-# Part 3
+# Part 3 Modeling Brownian Motion
 
 In this section we modeled Brownian motion which is the motion of a particle as it is being collided with molecules in random directions, this creates a "jittering" motion that is similar to the random walk. In the following code, we confine the particle to a 10 unit box. 
 
@@ -105,4 +106,4 @@ def randomwalker2dbox(Nsteps=100,stepsize=1):
       y[i] = ynew
   return x,y
 ```
- 
+ # Part 4 Animating Brownian Motion
